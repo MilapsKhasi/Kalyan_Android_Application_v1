@@ -1,0 +1,14 @@
+###### Class com.aistudio.kalyanpolytechnic.jmngr.R is created by jadx
+###### Class com.aistudio.kalyanpolytechnic.jmngr.R.attr is created by jadx
+###### Class com.aistudio.kalyanpolytechnic.jmngr.R.color is created by jadx
+###### Class com.aistudio.kalyanpolytechnic.jmngr.R.dimen is created by jadx
+###### Class com.aistudio.kalyanpolytechnic.jmngr.R.drawable is created by jadx
+###### Class com.aistudio.kalyanpolytechnic.jmngr.R.font is created by jadx
+###### Class com.aistudio.kalyanpolytechnic.jmngr.R.id is created by jadx
+###### Class com.aistudio.kalyanpolytechnic.jmngr.R.integer is created by jadx
+###### Class com.aistudio.kalyanpolytechnic.jmngr.R.layout is created by jadx
+###### Class com.aistudio.kalyanpolytechnic.jmngr.R.mipmap is created by jadx
+###### Class com.aistudio.kalyanpolytechnic.jmngr.R.raw is created by jadx
+###### Class com.aistudio.kalyanpolytechnic.jmngr.R.string is created by jadx
+###### Class com.aistudio.kalyanpolytechnic.jmngr.R.style is created by jadx
+###### Class com.aistudio.kalyanpolytechnic.jmngr.R.xml is created by jadx

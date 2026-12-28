@@ -1,0 +1,1010 @@
+﻿
+===== C:\Users\WELCOME\Downloads\Kalyan Polytechnic (1).apk_Decompiler.com\resources\AndroidManifest.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="1"
+    android:versionName="1.0"
+    android:compileSdkVersion="36"
+    android:compileSdkVersionCodename="16"
+    package="com.aistudio.kalyanpolytechnic.jmngr"
+    platformBuildVersionCode="36"
+    platformBuildVersionName="16">
+    <uses-sdk
+        android:minSdkVersion="24"
+        android:targetSdkVersion="36"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <permission
+        android:name="com.aistudio.kalyanpolytechnic.jmngr.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:protectionLevel="signature"/>
+    <uses-permission android:name="com.aistudio.kalyanpolytechnic.jmngr.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application
+        android:theme="@style/Theme.MyApplication"
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:debuggable="true"
+        android:allowBackup="true"
+        android:supportsRtl="true"
+        android:extractNativeLibs="false"
+        android:fullBackupContent="@xml/backup_rules"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:dataExtractionRules="@xml/data_extraction_rules">
+        <activity
+            android:theme="@style/Theme.MyApplication"
+            android:name="com.example.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:exported="false"
+            android:authorities="com.aistudio.kalyanpolytechnic.jmngr.fileprovider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths"/>
+        </provider>
+        <activity
+            android:name="androidx.compose.ui.tooling.PreviewActivity"
+            android:exported="true"/>
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:exported="false"
+            android:authorities="com.aistudio.kalyanpolytechnic.jmngr.androidx-startup">
+            <meta-data
+                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                android:value="androidx.startup"/>
+            <meta-data
+                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                android:value="androidx.startup"/>
+        </provider>
+        <activity
+            android:name="androidx.activity.ComponentActivity"
+            android:exported="true"/>
+        <receiver
+            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+            android:permission="android.permission.DUMP"
+            android:enabled="true"
+            android:exported="true"
+            android:directBootAware="false">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>
+
+
+===== C:\Users\WELCOME\Downloads\Kalyan Polytechnic (1).apk_Decompiler.com\resources\res\layout\custom_dialog.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <Button
+        android:id="@+id/dialog_button"
+        android:layout_width="100px"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:layout_marginRight="5dp"
+        android:text=" Ok "/>
+</RelativeLayout>
+
+
+===== C:\Users\WELCOME\Downloads\Kalyan Polytechnic (1).apk_Decompiler.com\resources\res\layout\ime_base_split_test_activity.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"/>
+
+
+===== C:\Users\WELCOME\Downloads\Kalyan Polytechnic (1).apk_Decompiler.com\resources\res\layout\ime_secondary_split_test_activity.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <EditText
+        android:gravity="center"
+        android:id="@+id/edit_text_id"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minHeight="200px"
+        android:text="EditText"
+        android:inputType="text"/>
+    <Button
+        android:id="@+id/hide_ime_id"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hide Ime"
+        android:textAllCaps="false"/>
+</LinearLayout>
+
+
+===== C:\Users\WELCOME\Downloads\Kalyan Polytechnic (1).apk_Decompiler.com\resources\res\layout\notification_action.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:id="@+id/action_container"
+    android:layout_width="0dp"
+    android:layout_height="48dp"
+    android:layout_weight="1"
+    android:paddingStart="4dp"
+    style="@style/Widget.Compat.NotificationActionContainer">
+    <ImageView
+        android:layout_gravity="start|center_vertical"
+        android:id="@+id/action_image"
+        android:layout_width="@dimen/notification_action_icon_size"
+        android:layout_height="@dimen/notification_action_icon_size"
+        android:scaleType="centerInside"/>
+    <TextView
+        android:ellipsize="end"
+        android:layout_gravity="start|center_vertical"
+        android:id="@+id/action_text"
+        android:clickable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:singleLine="true"
+        android:paddingStart="4dp"
+        style="@style/Widget.Compat.NotificationActionText"/>
+</LinearLayout>
+
+
+===== C:\Users\WELCOME\Downloads\Kalyan Polytechnic (1).apk_Decompiler.com\resources\res\layout\notification_action_tombstone.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:enabled="false"
+    android:orientation="horizontal"
+    android:id="@+id/action_container"
+    android:background="@null"
+    android:layout_width="0dp"
+    android:layout_height="48dp"
+    android:layout_weight="1"
+    android:paddingStart="4dp"
+    style="@style/Widget.Compat.NotificationActionContainer">
+    <ImageView
+        android:enabled="false"
+        android:layout_gravity="start|center_vertical"
+        android:id="@+id/action_image"
+        android:layout_width="@dimen/notification_action_icon_size"
+        android:layout_height="@dimen/notification_action_icon_size"
+        android:scaleType="centerInside"
+        android:alpha="0.5"/>
+    <TextView
+        android:enabled="false"
+        android:ellipsize="end"
+        android:layout_gravity="start|center_vertical"
+        android:id="@+id/action_text"
+        android:clickable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:singleLine="true"
+        android:alpha="0.5"
+        android:paddingStart="4dp"
+        style="@style/Widget.Compat.NotificationActionText"/>
+</LinearLayout>
+
+
+===== C:\Users\WELCOME\Downloads\Kalyan Polytechnic (1).apk_Decompiler.com\resources\res\layout\notification_template_custom_big.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/notification_background"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <include
+        android:layout_width="@dimen/notification_large_icon_width"
+        android:layout_height="@dimen/notification_large_icon_height"
+        layout="@layout/notification_template_icon_group"/>
+    <LinearLayout
+        android:layout_gravity="top"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/notification_large_icon_width">
+        <LinearLayout
+            android:orientation="horizontal"
+            android:id="@+id/notification_main_column_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="@dimen/notification_large_icon_height">
+            <FrameLayout
+                android:id="@+id/notification_main_column"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"/>
+            <FrameLayout
+                android:id="@+id/right_side"
+                android:paddingTop="@dimen/notification_right_side_padding_top"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp">
+                <ViewStub
+                    android:layout_gravity="end|top"
+                    android:id="@+id/time"
+                    android:visibility="gone"
+                    android:layout="@layout/notification_template_part_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+                <ViewStub
+                    android:layout_gravity="end|top"
+                    android:id="@+id/chronometer"
+                    android:visibility="gone"
+                    android:layout="@layout/notification_template_part_chronometer"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+                <TextView
+                    android:textAppearance="@style/TextAppearance.Compat.Notification.Info"
+                    android:layout_gravity="end|bottom"
+                    android:id="@+id/info"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:singleLine="true"/>
+            </FrameLayout>
+        </LinearLayout>
+        <ImageView
+            android:id="@+id/action_divider"
+            android:background="#29000000"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"/>
+        <LinearLayout
+            android:orientation="horizontal"
+            android:id="@+id/actions"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="-8dp"/>
+    </LinearLayout>
+</FrameLayout>
+
+
+===== C:\Users\WELCOME\Downloads\Kalyan Polytechnic (1).apk_Decompiler.com\resources\res\layout\notification_template_icon_group.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/icon_group"
+    android:layout_width="@dimen/notification_large_icon_width"
+    android:layout_height="@dimen/notification_large_icon_height">
+    <ImageView
+        android:id="@+id/icon"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/notification_big_circle_margin"
+        android:layout_marginBottom="@dimen/notification_big_circle_margin"
+        android:scaleType="centerInside"
+        android:layout_marginStart="@dimen/notification_big_circle_margin"
+        android:layout_marginEnd="@dimen/notification_big_circle_margin"/>
+    <ImageView
+        android:layout_gravity="end|bottom"
+        android:id="@+id/right_icon"
+        android:visibility="gone"
+        android:layout_width="@dimen/notification_right_icon_size"
+        android:layout_height="@dimen/notification_right_icon_size"
+        android:layout_marginBottom="8dp"
+        android:scaleType="centerInside"
+        android:layout_marginEnd="8dp"/>
+</FrameLayout>
+
+
+===== C:\Users\WELCOME\Downloads\Kalyan Polytechnic (1).apk_Decompiler.com\resources\res\layout\notification_template_part_chronometer.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<Chronometer xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textAppearance="@style/TextAppearance.Compat.Notification.Time"
+    android:id="@+id/chronometer"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:singleLine="true"/>
+
+
+===== C:\Users\WELCOME\Downloads\Kalyan Polytechnic (1).apk_Decompiler.com\resources\res\layout\notification_template_part_time.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<DateTimeView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textAppearance="@style/TextAppearance.Compat.Notification.Time"
+    android:id="@+id/time"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:singleLine="true"/>
+
+
+===== C:\Users\WELCOME\Downloads\Kalyan Polytechnic (1).apk_Decompiler.com\resources\res\values\attrs.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="action" format="string">
+    </attr>
+    <attr name="alpha" format="float">
+    </attr>
+    <attr name="argType" format="string">
+    </attr>
+    <attr name="data" format="string">
+    </attr>
+    <attr name="dataPattern" format="string">
+    </attr>
+    <attr name="destination" format="reference">
+    </attr>
+    <attr name="enterAnim" format="reference">
+    </attr>
+    <attr name="exitAnim" format="reference">
+    </attr>
+    <attr name="font" format="reference">
+    </attr>
+    <attr name="fontProviderAuthority" format="string">
+    </attr>
+    <attr name="fontProviderCerts" format="reference">
+    </attr>
+    <attr name="fontProviderFallbackQuery" format="string">
+    </attr>
+    <attr name="fontProviderFetchStrategy">
+        <enum name="blocking" value="0" />
+        <enum name="async" value="1" />
+    </attr>
+    <attr name="fontProviderFetchTimeout" format="integer">
+        <enum name="forever" value="-1" />
+    </attr>
+    <attr name="fontProviderPackage" format="string">
+    </attr>
+    <attr name="fontProviderQuery" format="string">
+    </attr>
+    <attr name="fontProviderSystemFontFamily" format="string">
+    </attr>
+    <attr name="fontStyle">
+        <enum name="normal" value="0" />
+        <enum name="italic" value="1" />
+    </attr>
+    <attr name="fontVariationSettings" format="string">
+    </attr>
+    <attr name="fontWeight" format="integer">
+    </attr>
+    <attr name="graph" format="reference">
+    </attr>
+    <attr name="lStar" format="float">
+    </attr>
+    <attr name="launchSingleTop" format="boolean">
+    </attr>
+    <attr name="mimeType" format="string">
+    </attr>
+    <attr name="navGraph" format="reference">
+    </attr>
+    <attr name="nestedScrollViewStyle" format="reference">
+    </attr>
+    <attr name="nullable" format="boolean">
+    </attr>
+    <attr name="popEnterAnim" format="reference">
+    </attr>
+    <attr name="popExitAnim" format="reference">
+    </attr>
+    <attr name="popUpTo" format="reference">
+    </attr>
+    <attr name="popUpToInclusive" format="boolean">
+    </attr>
+    <attr name="popUpToSaveState" format="boolean">
+    </attr>
+    <attr name="queryPatterns" format="reference">
+    </attr>
+    <attr name="restoreState" format="boolean">
+    </attr>
+    <attr name="route" format="string">
+    </attr>
+    <attr name="shortcutMatchRequired" format="boolean">
+    </attr>
+    <attr name="startDestination" format="reference">
+    </attr>
+    <attr name="targetPackage" format="string">
+    </attr>
+    <attr name="ttcIndex" format="integer">
+    </attr>
+    <attr name="uri" format="string">
+    </attr>
+</resources>
+
+
+===== C:\Users\WELCOME\Downloads\Kalyan Polytechnic (1).apk_Decompiler.com\resources\res\values\colors.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="androidx_core_ripple_material_light">#1f000000</color>
+    <color name="androidx_core_secondary_text_default_material_light">#8a000000</color>
+    <color name="call_notification_answer_color">#1d873b</color>
+    <color name="call_notification_decline_color">#d93025</color>
+    <color name="notification_action_color_filter">@color/androidx_core_secondary_text_default_material_light</color>
+    <color name="notification_icon_bg_color">#ff9e9e9e</color>
+</resources>
+
+
+===== C:\Users\WELCOME\Downloads\Kalyan Polytechnic (1).apk_Decompiler.com\resources\res\values\dimens.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="compat_button_inset_horizontal_material">4dp</dimen>
+    <dimen name="compat_button_inset_vertical_material">6dp</dimen>
+    <dimen name="compat_button_padding_horizontal_material">8dp</dimen>
+    <dimen name="compat_button_padding_vertical_material">4dp</dimen>
+    <dimen name="compat_control_corner_material">2dp</dimen>
+    <dimen name="compat_notification_large_icon_max_height">320dp</dimen>
+    <dimen name="compat_notification_large_icon_max_width">320dp</dimen>
+    <dimen name="notification_action_icon_size">32dp</dimen>
+    <dimen name="notification_action_text_size">13sp</dimen>
+    <dimen name="notification_big_circle_margin">12dp</dimen>
+    <dimen name="notification_content_margin_start">0dp</dimen>
+    <dimen name="notification_large_icon_height">64dp</dimen>
+    <dimen name="notification_large_icon_width">64dp</dimen>
+    <dimen name="notification_main_column_padding_top">0dp</dimen>
+    <dimen name="notification_media_narrow_margin">12dp</dimen>
+    <dimen name="notification_right_icon_size">16dp</dimen>
+    <dimen name="notification_right_side_padding_top">4dp</dimen>
+    <dimen name="notification_small_icon_background_padding">3dp</dimen>
+    <dimen name="notification_small_icon_size_as_large">24dp</dimen>
+    <dimen name="notification_subtext_size">13sp</dimen>
+    <dimen name="notification_top_pad">10dp</dimen>
+    <dimen name="notification_top_pad_large_text">5dp</dimen>
+</resources>
+
+
+===== C:\Users\WELCOME\Downloads\Kalyan Polytechnic (1).apk_Decompiler.com\resources\res\values\drawables.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <drawable name="notification_template_icon_bg">#3333b5e5</drawable>
+    <drawable name="notification_template_icon_low_bg">#0cffffff</drawable>
+</resources>
+
+
+===== C:\Users\WELCOME\Downloads\Kalyan Polytechnic (1).apk_Decompiler.com\resources\res\values\integers.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="m3c_window_layout_in_display_cutout_mode">1</integer>
+    <integer name="status_bar_notification_info_maxnum">999</integer>
+</resources>
+
+
+===== C:\Users\WELCOME\Downloads\Kalyan Polytechnic (1).apk_Decompiler.com\resources\res\values\public.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <public type="attr" name="action" id="0x7f010000" />
+    <public type="attr" name="alpha" id="0x7f010001" />
+    <public type="attr" name="argType" id="0x7f010002" />
+    <public type="attr" name="data" id="0x7f010003" />
+    <public type="attr" name="dataPattern" id="0x7f010004" />
+    <public type="attr" name="destination" id="0x7f010005" />
+    <public type="attr" name="enterAnim" id="0x7f010006" />
+    <public type="attr" name="exitAnim" id="0x7f010007" />
+    <public type="attr" name="font" id="0x7f010008" />
+    <public type="attr" name="fontProviderAuthority" id="0x7f010009" />
+    <public type="attr" name="fontProviderCerts" id="0x7f01000a" />
+    <public type="attr" name="fontProviderFallbackQuery" id="0x7f01000b" />
+    <public type="attr" name="fontProviderFetchStrategy" id="0x7f01000c" />
+    <public type="attr" name="fontProviderFetchTimeout" id="0x7f01000d" />
+    <public type="attr" name="fontProviderPackage" id="0x7f01000e" />
+    <public type="attr" name="fontProviderQuery" id="0x7f01000f" />
+    <public type="attr" name="fontProviderSystemFontFamily" id="0x7f010010" />
+    <public type="attr" name="fontStyle" id="0x7f010011" />
+    <public type="attr" name="fontVariationSettings" id="0x7f010012" />
+    <public type="attr" name="fontWeight" id="0x7f010013" />
+    <public type="attr" name="graph" id="0x7f010014" />
+    <public type="attr" name="lStar" id="0x7f010015" />
+    <public type="attr" name="launchSingleTop" id="0x7f010016" />
+    <public type="attr" name="mimeType" id="0x7f010017" />
+    <public type="attr" name="navGraph" id="0x7f010018" />
+    <public type="attr" name="nestedScrollViewStyle" id="0x7f010019" />
+    <public type="attr" name="nullable" id="0x7f01001a" />
+    <public type="attr" name="popEnterAnim" id="0x7f01001b" />
+    <public type="attr" name="popExitAnim" id="0x7f01001c" />
+    <public type="attr" name="popUpTo" id="0x7f01001d" />
+    <public type="attr" name="popUpToInclusive" id="0x7f01001e" />
+    <public type="attr" name="popUpToSaveState" id="0x7f01001f" />
+    <public type="attr" name="queryPatterns" id="0x7f010020" />
+    <public type="attr" name="restoreState" id="0x7f010021" />
+    <public type="attr" name="route" id="0x7f010022" />
+    <public type="attr" name="shortcutMatchRequired" id="0x7f010023" />
+    <public type="attr" name="startDestination" id="0x7f010024" />
+    <public type="attr" name="targetPackage" id="0x7f010025" />
+    <public type="attr" name="ttcIndex" id="0x7f010026" />
+    <public type="attr" name="uri" id="0x7f010027" />
+    <public type="color" name="androidx_core_ripple_material_light" id="0x7f020000" />
+    <public type="color" name="androidx_core_secondary_text_default_material_light" id="0x7f020001" />
+    <public type="color" name="call_notification_answer_color" id="0x7f020002" />
+    <public type="color" name="call_notification_decline_color" id="0x7f020003" />
+    <public type="color" name="notification_action_color_filter" id="0x7f020004" />
+    <public type="color" name="notification_icon_bg_color" id="0x7f020005" />
+    <public type="color" name="vector_tint_color" id="0x7f020006" />
+    <public type="color" name="vector_tint_theme_color" id="0x7f020007" />
+    <public type="dimen" name="compat_button_inset_horizontal_material" id="0x7f030000" />
+    <public type="dimen" name="compat_button_inset_vertical_material" id="0x7f030001" />
+    <public type="dimen" name="compat_button_padding_horizontal_material" id="0x7f030002" />
+    <public type="dimen" name="compat_button_padding_vertical_material" id="0x7f030003" />
+    <public type="dimen" name="compat_control_corner_material" id="0x7f030004" />
+    <public type="dimen" name="compat_notification_large_icon_max_height" id="0x7f030005" />
+    <public type="dimen" name="compat_notification_large_icon_max_width" id="0x7f030006" />
+    <public type="dimen" name="notification_action_icon_size" id="0x7f030007" />
+    <public type="dimen" name="notification_action_text_size" id="0x7f030008" />
+    <public type="dimen" name="notification_big_circle_margin" id="0x7f030009" />
+    <public type="dimen" name="notification_content_margin_start" id="0x7f03000a" />
+    <public type="dimen" name="notification_large_icon_height" id="0x7f03000b" />
+    <public type="dimen" name="notification_large_icon_width" id="0x7f03000c" />
+    <public type="dimen" name="notification_main_column_padding_top" id="0x7f03000d" />
+    <public type="dimen" name="notification_media_narrow_margin" id="0x7f03000e" />
+    <public type="dimen" name="notification_right_icon_size" id="0x7f03000f" />
+    <public type="dimen" name="notification_right_side_padding_top" id="0x7f030010" />
+    <public type="dimen" name="notification_small_icon_background_padding" id="0x7f030011" />
+    <public type="dimen" name="notification_small_icon_size_as_large" id="0x7f030012" />
+    <public type="dimen" name="notification_subtext_size" id="0x7f030013" />
+    <public type="dimen" name="notification_top_pad" id="0x7f030014" />
+    <public type="dimen" name="notification_top_pad_large_text" id="0x7f030015" />
+    <public type="drawable" name="ic_call_answer" id="0x7f040000" />
+    <public type="drawable" name="ic_call_answer_low" id="0x7f040001" />
+    <public type="drawable" name="ic_call_answer_video" id="0x7f040002" />
+    <public type="drawable" name="ic_call_answer_video_low" id="0x7f040003" />
+    <public type="drawable" name="ic_call_decline" id="0x7f040004" />
+    <public type="drawable" name="ic_call_decline_low" id="0x7f040005" />
+    <public type="drawable" name="ic_launcher_background" id="0x7f040006" />
+    <public type="drawable" name="ic_launcher_foreground" id="0x7f040007" />
+    <public type="drawable" name="img_admission_poster" id="0x7f040008" />
+    <public type="drawable" name="img_boys_hostel" id="0x7f040009" />
+    <public type="drawable" name="img_campus_building" id="0x7f04000a" />
+    <public type="drawable" name="img_campus_hero" id="0x7f04000b" />
+    <public type="drawable" name="img_career_guide_cover" id="0x7f04000c" />
+    <public type="drawable" name="img_courses_banner" id="0x7f04000d" />
+    <public type="drawable" name="img_ebrochure" id="0x7f04000e" />
+    <public type="drawable" name="img_electrical_banner" id="0x7f04000f" />
+    <public type="drawable" name="img_foundation_logo" id="0x7f040010" />
+    <public type="drawable" name="img_placement_banner" id="0x7f040011" />
+    <public type="drawable" name="kalyan_app_icon" id="0x7f040012" />
+    <public type="drawable" name="notification_action_background" id="0x7f040013" />
+    <public type="drawable" name="notification_bg" id="0x7f040014" />
+    <public type="drawable" name="notification_bg_low" id="0x7f040015" />
+    <public type="drawable" name="notification_bg_low_normal" id="0x7f040016" />
+    <public type="drawable" name="notification_bg_low_pressed" id="0x7f040017" />
+    <public type="drawable" name="notification_bg_normal" id="0x7f040018" />
+    <public type="drawable" name="notification_bg_normal_pressed" id="0x7f040019" />
+    <public type="drawable" name="notification_icon_background" id="0x7f04001a" />
+    <public type="drawable" name="notification_oversize_large_icon_bg" id="0x7f04001b" />
+    <public type="drawable" name="notification_template_icon_bg" id="0x7f04001c" />
+    <public type="drawable" name="notification_template_icon_low_bg" id="0x7f04001d" />
+    <public type="drawable" name="notification_tile_bg" id="0x7f04001e" />
+    <public type="drawable" name="notify_panel_notification_icon_bg" id="0x7f04001f" />
+    <public type="font" name="inter" id="0x7f050000" />
+    <public type="font" name="jetbrains_mono" id="0x7f050001" />
+    <public type="font" name="plus_jakarta_sans" id="0x7f050002" />
+    <public type="id" name="accessibility_action_clickable_span" id="0x7f060000" />
+    <public type="id" name="accessibility_custom_action_0" id="0x7f060001" />
+    <public type="id" name="accessibility_custom_action_1" id="0x7f060002" />
+    <public type="id" name="accessibility_custom_action_10" id="0x7f060003" />
+    <public type="id" name="accessibility_custom_action_11" id="0x7f060004" />
+    <public type="id" name="accessibility_custom_action_12" id="0x7f060005" />
+    <public type="id" name="accessibility_custom_action_13" id="0x7f060006" />
+    <public type="id" name="accessibility_custom_action_14" id="0x7f060007" />
+    <public type="id" name="accessibility_custom_action_15" id="0x7f060008" />
+    <public type="id" name="accessibility_custom_action_16" id="0x7f060009" />
+    <public type="id" name="accessibility_custom_action_17" id="0x7f06000a" />
+    <public type="id" name="accessibility_custom_action_18" id="0x7f06000b" />
+    <public type="id" name="accessibility_custom_action_19" id="0x7f06000c" />
+    <public type="id" name="accessibility_custom_action_2" id="0x7f06000d" />
+    <public type="id" name="accessibility_custom_action_20" id="0x7f06000e" />
+    <public type="id" name="accessibility_custom_action_21" id="0x7f06000f" />
+    <public type="id" name="accessibility_custom_action_22" id="0x7f060010" />
+    <public type="id" name="accessibility_custom_action_23" id="0x7f060011" />
+    <public type="id" name="accessibility_custom_action_24" id="0x7f060012" />
+    <public type="id" name="accessibility_custom_action_25" id="0x7f060013" />
+    <public type="id" name="accessibility_custom_action_26" id="0x7f060014" />
+    <public type="id" name="accessibility_custom_action_27" id="0x7f060015" />
+    <public type="id" name="accessibility_custom_action_28" id="0x7f060016" />
+    <public type="id" name="accessibility_custom_action_29" id="0x7f060017" />
+    <public type="id" name="accessibility_custom_action_3" id="0x7f060018" />
+    <public type="id" name="accessibility_custom_action_30" id="0x7f060019" />
+    <public type="id" name="accessibility_custom_action_31" id="0x7f06001a" />
+    <public type="id" name="accessibility_custom_action_4" id="0x7f06001b" />
+    <public type="id" name="accessibility_custom_action_5" id="0x7f06001c" />
+    <public type="id" name="accessibility_custom_action_6" id="0x7f06001d" />
+    <public type="id" name="accessibility_custom_action_7" id="0x7f06001e" />
+    <public type="id" name="accessibility_custom_action_8" id="0x7f06001f" />
+    <public type="id" name="accessibility_custom_action_9" id="0x7f060020" />
+    <public type="id" name="action_container" id="0x7f060021" />
+    <public type="id" name="action_divider" id="0x7f060022" />
+    <public type="id" name="action_image" id="0x7f060023" />
+    <public type="id" name="action_text" id="0x7f060024" />
+    <public type="id" name="actions" id="0x7f060025" />
+    <public type="id" name="androidx_compose_ui_view_composition_context" id="0x7f060026" />
+    <public type="id" name="async" id="0x7f060027" />
+    <public type="id" name="blocking" id="0x7f060028" />
+    <public type="id" name="chronometer" id="0x7f060029" />
+    <public type="id" name="compose_view_saveable_id_tag" id="0x7f06002a" />
+    <public type="id" name="consume_window_insets_tag" id="0x7f06002b" />
+    <public type="id" name="dialog_button" id="0x7f06002c" />
+    <public type="id" name="edit_text_id" id="0x7f06002d" />
+    <public type="id" name="forever" id="0x7f06002e" />
+    <public type="id" name="hide_graphics_layer_in_inspector_tag" id="0x7f06002f" />
+    <public type="id" name="hide_ime_id" id="0x7f060030" />
+    <public type="id" name="hide_in_inspector_tag" id="0x7f060031" />
+    <public type="id" name="icon" id="0x7f060032" />
+    <public type="id" name="icon_group" id="0x7f060033" />
+    <public type="id" name="info" id="0x7f060034" />
+    <public type="id" name="inspection_slot_table_set" id="0x7f060035" />
+    <public type="id" name="is_pooling_container_tag" id="0x7f060036" />
+    <public type="id" name="italic" id="0x7f060037" />
+    <public type="id" name="line1" id="0x7f060038" />
+    <public type="id" name="line3" id="0x7f060039" />
+    <public type="id" name="nav_controller_view_tag" id="0x7f06003a" />
+    <public type="id" name="normal" id="0x7f06003b" />
+    <public type="id" name="notification_background" id="0x7f06003c" />
+    <public type="id" name="notification_main_column" id="0x7f06003d" />
+    <public type="id" name="notification_main_column_container" id="0x7f06003e" />
+    <public type="id" name="pooling_container_listener_holder_tag" id="0x7f06003f" />
+    <public type="id" name="report_drawn" id="0x7f060040" />
+    <public type="id" name="right_icon" id="0x7f060041" />
+    <public type="id" name="right_side" id="0x7f060042" />
+    <public type="id" name="tag_accessibility_actions" id="0x7f060043" />
+    <public type="id" name="tag_accessibility_clickable_spans" id="0x7f060044" />
+    <public type="id" name="tag_accessibility_heading" id="0x7f060045" />
+    <public type="id" name="tag_accessibility_pane_title" id="0x7f060046" />
+    <public type="id" name="tag_compat_insets_dispatch" id="0x7f060047" />
+    <public type="id" name="tag_on_apply_window_listener" id="0x7f060048" />
+    <public type="id" name="tag_on_receive_content_listener" id="0x7f060049" />
+    <public type="id" name="tag_on_receive_content_mime_types" id="0x7f06004a" />
+    <public type="id" name="tag_screen_reader_focusable" id="0x7f06004b" />
+    <public type="id" name="tag_state_description" id="0x7f06004c" />
+    <public type="id" name="tag_system_bar_state_monitor" id="0x7f06004d" />
+    <public type="id" name="tag_transition_group" id="0x7f06004e" />
+    <public type="id" name="tag_unhandled_key_event_manager" id="0x7f06004f" />
+    <public type="id" name="tag_unhandled_key_listeners" id="0x7f060050" />
+    <public type="id" name="tag_window_insets_animation_callback" id="0x7f060051" />
+    <public type="id" name="text" id="0x7f060052" />
+    <public type="id" name="text2" id="0x7f060053" />
+    <public type="id" name="time" id="0x7f060054" />
+    <public type="id" name="title" id="0x7f060055" />
+    <public type="id" name="view_tree_disjoint_parent" id="0x7f060056" />
+    <public type="id" name="view_tree_lifecycle_owner" id="0x7f060057" />
+    <public type="id" name="view_tree_on_back_pressed_dispatcher_owner" id="0x7f060058" />
+    <public type="id" name="view_tree_saved_state_registry_owner" id="0x7f060059" />
+    <public type="id" name="view_tree_view_model_store_owner" id="0x7f06005a" />
+    <public type="id" name="wrapped_composition_tag" id="0x7f06005b" />
+    <public type="integer" name="m3c_window_layout_in_display_cutout_mode" id="0x7f070000" />
+    <public type="integer" name="status_bar_notification_info_maxnum" id="0x7f070001" />
+    <public type="layout" name="custom_dialog" id="0x7f080000" />
+    <public type="layout" name="ime_base_split_test_activity" id="0x7f080001" />
+    <public type="layout" name="ime_secondary_split_test_activity" id="0x7f080002" />
+    <public type="layout" name="notification_action" id="0x7f080003" />
+    <public type="layout" name="notification_action_tombstone" id="0x7f080004" />
+    <public type="layout" name="notification_template_custom_big" id="0x7f080005" />
+    <public type="layout" name="notification_template_icon_group" id="0x7f080006" />
+    <public type="layout" name="notification_template_part_chronometer" id="0x7f080007" />
+    <public type="layout" name="notification_template_part_time" id="0x7f080008" />
+    <public type="mipmap" name="ic_launcher" id="0x7f090000" />
+    <public type="mipmap" name="ic_launcher_round" id="0x7f090001" />
+    <public type="raw" name="career_blueprint_guide" id="0x7f0a0000" />
+    <public type="string" name="action_download_pdf" id="0x7f0b0000" />
+    <public type="string" name="action_open" id="0x7f0b0001" />
+    <public type="string" name="action_pdf_short" id="0x7f0b0002" />
+    <public type="string" name="action_read_guide" id="0x7f0b0003" />
+    <public type="string" name="action_reset_zoom" id="0x7f0b0004" />
+    <public type="string" name="action_view_brochure" id="0x7f0b0005" />
+    <public type="string" name="androidx_startup" id="0x7f0b0006" />
+    <public type="string" name="app_name" id="0x7f0b0007" />
+    <public type="string" name="call_notification_answer_action" id="0x7f0b0008" />
+    <public type="string" name="call_notification_answer_video_action" id="0x7f0b0009" />
+    <public type="string" name="call_notification_decline_action" id="0x7f0b000a" />
+    <public type="string" name="call_notification_hang_up_action" id="0x7f0b000b" />
+    <public type="string" name="call_notification_incoming_text" id="0x7f0b000c" />
+    <public type="string" name="call_notification_ongoing_text" id="0x7f0b000d" />
+    <public type="string" name="call_notification_screening_text" id="0x7f0b000e" />
+    <public type="string" name="career_guide_subtitle" id="0x7f0b000f" />
+    <public type="string" name="career_guide_title" id="0x7f0b0010" />
+    <public type="string" name="cd_admission_poster" id="0x7f0b0011" />
+    <public type="string" name="cd_boys_hostel" id="0x7f0b0012" />
+    <public type="string" name="cd_call_institute" id="0x7f0b0013" />
+    <public type="string" name="cd_campus_building" id="0x7f0b0014" />
+    <public type="string" name="cd_campus_hero" id="0x7f0b0015" />
+    <public type="string" name="cd_career_guide_page" id="0x7f0b0016" />
+    <public type="string" name="cd_close_preview" id="0x7f0b0017" />
+    <public type="string" name="cd_courses_banner" id="0x7f0b0018" />
+    <public type="string" name="cd_download_pdf" id="0x7f0b0019" />
+    <public type="string" name="cd_ebrochure_image" id="0x7f0b001a" />
+    <public type="string" name="cd_electrical_banner" id="0x7f0b001b" />
+    <public type="string" name="cd_enter_fullscreen" id="0x7f0b001c" />
+    <public type="string" name="cd_exit_fullscreen" id="0x7f0b001d" />
+    <public type="string" name="cd_external_link" id="0x7f0b001e" />
+    <public type="string" name="cd_foundation_logo" id="0x7f0b001f" />
+    <public type="string" name="cd_navigate_section" id="0x7f0b0020" />
+    <public type="string" name="cd_placement_banner" id="0x7f0b0021" />
+    <public type="string" name="cd_verified_badge" id="0x7f0b0022" />
+    <public type="string" name="cd_whatsapp_chat" id="0x7f0b0023" />
+    <public type="string" name="close_drawer" id="0x7f0b0024" />
+    <public type="string" name="close_sheet" id="0x7f0b0025" />
+    <public type="string" name="college_subtitle" id="0x7f0b0026" />
+    <public type="string" name="default_error_message" id="0x7f0b0027" />
+    <public type="string" name="default_popup_window_title" id="0x7f0b0028" />
+    <public type="string" name="dropdown_menu" id="0x7f0b0029" />
+    <public type="string" name="ebrochure_subtitle" id="0x7f0b002a" />
+    <public type="string" name="ebrochure_title" id="0x7f0b002b" />
+    <public type="string" name="in_progress" id="0x7f0b002c" />
+    <public type="string" name="indeterminate" id="0x7f0b002d" />
+    <public type="string" name="m3c_bottom_sheet_collapse_description" id="0x7f0b002e" />
+    <public type="string" name="m3c_bottom_sheet_dismiss_description" id="0x7f0b002f" />
+    <public type="string" name="m3c_bottom_sheet_drag_handle_description" id="0x7f0b0030" />
+    <public type="string" name="m3c_bottom_sheet_expand_description" id="0x7f0b0031" />
+    <public type="string" name="m3c_bottom_sheet_pane_title" id="0x7f0b0032" />
+    <public type="string" name="m3c_date_input_headline" id="0x7f0b0033" />
+    <public type="string" name="m3c_date_input_headline_description" id="0x7f0b0034" />
+    <public type="string" name="m3c_date_input_invalid_for_pattern" id="0x7f0b0035" />
+    <public type="string" name="m3c_date_input_invalid_not_allowed" id="0x7f0b0036" />
+    <public type="string" name="m3c_date_input_invalid_year_range" id="0x7f0b0037" />
+    <public type="string" name="m3c_date_input_label" id="0x7f0b0038" />
+    <public type="string" name="m3c_date_input_no_input_description" id="0x7f0b0039" />
+    <public type="string" name="m3c_date_input_title" id="0x7f0b003a" />
+    <public type="string" name="m3c_date_picker_headline" id="0x7f0b003b" />
+    <public type="string" name="m3c_date_picker_headline_description" id="0x7f0b003c" />
+    <public type="string" name="m3c_date_picker_navigate_to_year_description" id="0x7f0b003d" />
+    <public type="string" name="m3c_date_picker_no_selection_description" id="0x7f0b003e" />
+    <public type="string" name="m3c_date_picker_scroll_to_earlier_years" id="0x7f0b003f" />
+    <public type="string" name="m3c_date_picker_scroll_to_later_years" id="0x7f0b0040" />
+    <public type="string" name="m3c_date_picker_switch_to_calendar_mode" id="0x7f0b0041" />
+    <public type="string" name="m3c_date_picker_switch_to_day_selection" id="0x7f0b0042" />
+    <public type="string" name="m3c_date_picker_switch_to_input_mode" id="0x7f0b0043" />
+    <public type="string" name="m3c_date_picker_switch_to_next_month" id="0x7f0b0044" />
+    <public type="string" name="m3c_date_picker_switch_to_previous_month" id="0x7f0b0045" />
+    <public type="string" name="m3c_date_picker_switch_to_year_selection" id="0x7f0b0046" />
+    <public type="string" name="m3c_date_picker_title" id="0x7f0b0047" />
+    <public type="string" name="m3c_date_picker_today_description" id="0x7f0b0048" />
+    <public type="string" name="m3c_date_picker_year_picker_pane_title" id="0x7f0b0049" />
+    <public type="string" name="m3c_date_range_input_invalid_range_input" id="0x7f0b004a" />
+    <public type="string" name="m3c_date_range_input_title" id="0x7f0b004b" />
+    <public type="string" name="m3c_date_range_picker_day_in_range" id="0x7f0b004c" />
+    <public type="string" name="m3c_date_range_picker_end_headline" id="0x7f0b004d" />
+    <public type="string" name="m3c_date_range_picker_scroll_to_next_month" id="0x7f0b004e" />
+    <public type="string" name="m3c_date_range_picker_scroll_to_previous_month" id="0x7f0b004f" />
+    <public type="string" name="m3c_date_range_picker_start_headline" id="0x7f0b0050" />
+    <public type="string" name="m3c_date_range_picker_title" id="0x7f0b0051" />
+    <public type="string" name="m3c_dialog" id="0x7f0b0052" />
+    <public type="string" name="m3c_dropdown_menu_collapsed" id="0x7f0b0053" />
+    <public type="string" name="m3c_dropdown_menu_expanded" id="0x7f0b0054" />
+    <public type="string" name="m3c_dropdown_menu_toggle" id="0x7f0b0055" />
+    <public type="string" name="m3c_search_bar_search" id="0x7f0b0056" />
+    <public type="string" name="m3c_snackbar_dismiss" id="0x7f0b0057" />
+    <public type="string" name="m3c_suggestions_available" id="0x7f0b0058" />
+    <public type="string" name="m3c_time_picker_am" id="0x7f0b0059" />
+    <public type="string" name="m3c_time_picker_hour" id="0x7f0b005a" />
+    <public type="string" name="m3c_time_picker_hour_24h_suffix" id="0x7f0b005b" />
+    <public type="string" name="m3c_time_picker_hour_selection" id="0x7f0b005c" />
+    <public type="string" name="m3c_time_picker_hour_suffix" id="0x7f0b005d" />
+    <public type="string" name="m3c_time_picker_hour_text_field" id="0x7f0b005e" />
+    <public type="string" name="m3c_time_picker_minute" id="0x7f0b005f" />
+    <public type="string" name="m3c_time_picker_minute_selection" id="0x7f0b0060" />
+    <public type="string" name="m3c_time_picker_minute_suffix" id="0x7f0b0061" />
+    <public type="string" name="m3c_time_picker_minute_text_field" id="0x7f0b0062" />
+    <public type="string" name="m3c_time_picker_period_toggle_description" id="0x7f0b0063" />
+    <public type="string" name="m3c_time_picker_pm" id="0x7f0b0064" />
+    <public type="string" name="m3c_tooltip_long_press_label" id="0x7f0b0065" />
+    <public type="string" name="m3c_tooltip_pane_description" id="0x7f0b0066" />
+    <public type="string" name="nav_brochure" id="0x7f0b0067" />
+    <public type="string" name="nav_campus" id="0x7f0b0068" />
+    <public type="string" name="nav_contact" id="0x7f0b0069" />
+    <public type="string" name="nav_courses" id="0x7f0b006a" />
+    <public type="string" name="nav_guide" id="0x7f0b006b" />
+    <public type="string" name="nav_home" id="0x7f0b006c" />
+    <public type="string" name="navigation_menu" id="0x7f0b006d" />
+    <public type="string" name="not_selected" id="0x7f0b006e" />
+    <public type="string" name="range_end" id="0x7f0b006f" />
+    <public type="string" name="range_start" id="0x7f0b0070" />
+    <public type="string" name="resources_section_title" id="0x7f0b0071" />
+    <public type="string" name="section_campus_gallery" id="0x7f0b0072" />
+    <public type="string" name="section_program_banners" id="0x7f0b0073" />
+    <public type="string" name="selected" id="0x7f0b0074" />
+    <public type="string" name="state_empty" id="0x7f0b0075" />
+    <public type="string" name="state_off" id="0x7f0b0076" />
+    <public type="string" name="state_on" id="0x7f0b0077" />
+    <public type="string" name="status_bar_notification_info_overflow" id="0x7f0b0078" />
+    <public type="string" name="switch_role" id="0x7f0b0079" />
+    <public type="string" name="tab" id="0x7f0b007a" />
+    <public type="string" name="template_percent" id="0x7f0b007b" />
+    <public type="string" name="tooltip_description" id="0x7f0b007c" />
+    <public type="string" name="tooltip_label" id="0x7f0b007d" />
+    <public type="style" name="DialogWindowTheme" id="0x7f0c0000" />
+    <public type="style" name="EdgeToEdgeFloatingDialogTheme" id="0x7f0c0001" />
+    <public type="style" name="EdgeToEdgeFloatingDialogWindowTheme" id="0x7f0c0002" />
+    <public type="style" name="FloatingDialogTheme" id="0x7f0c0003" />
+    <public type="style" name="FloatingDialogWindowTheme" id="0x7f0c0004" />
+    <public type="style" name="TextAppearance.Compat.Notification" id="0x7f0c0005" />
+    <public type="style" name="TextAppearance.Compat.Notification.Info" id="0x7f0c0006" />
+    <public type="style" name="TextAppearance.Compat.Notification.Line2" id="0x7f0c0007" />
+    <public type="style" name="TextAppearance.Compat.Notification.Time" id="0x7f0c0008" />
+    <public type="style" name="TextAppearance.Compat.Notification.Title" id="0x7f0c0009" />
+    <public type="style" name="Theme.MyApplication" id="0x7f0c000a" />
+    <public type="style" name="Widget.Compat.NotificationActionContainer" id="0x7f0c000b" />
+    <public type="style" name="Widget.Compat.NotificationActionText" id="0x7f0c000c" />
+    <public type="xml" name="backup_rules" id="0x7f0e0000" />
+    <public type="xml" name="data_extraction_rules" id="0x7f0e0001" />
+    <public type="xml" name="file_paths" id="0x7f0e0002" />
+</resources>
+
+
+===== C:\Users\WELCOME\Downloads\Kalyan Polytechnic (1).apk_Decompiler.com\resources\res\values\strings.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_download_pdf">Download PDF</string>
+    <string name="action_open">Open</string>
+    <string name="action_pdf_short">PDF</string>
+    <string name="action_read_guide">Read Guide</string>
+    <string name="action_reset_zoom">Reset Zoom</string>
+    <string name="action_view_brochure">View Brochure</string>
+    <string name="androidx_startup">androidx.startup</string>
+    <string name="app_name">Kalyan Polytechnic</string>
+    <string name="call_notification_answer_action">Answer</string>
+    <string name="call_notification_answer_video_action">Video</string>
+    <string name="call_notification_decline_action">Decline</string>
+    <string name="call_notification_hang_up_action">Hang Up</string>
+    <string name="call_notification_incoming_text">Incoming call</string>
+    <string name="call_notification_ongoing_text">Ongoing call</string>
+    <string name="call_notification_screening_text">Screening an incoming call</string>
+    <string name="career_guide_subtitle">14-page mobile guide covering Polytechnic, B.Voc &amp; degree pathways</string>
+    <string name="career_guide_title">The Career Blueprint</string>
+    <string name="cd_admission_poster">Kalyan Polytechnic admissions poster for Diploma Engineering and B.Voc courses</string>
+    <string name="cd_boys_hostel">Kalyan Polytechnic Boys Hostel poster with rooms, canteen, study room, and games</string>
+    <string name="cd_call_institute">Call Kalyan Polytechnic</string>
+    <string name="cd_campus_building">Kalyan Polytechnic main academic building front entrance and stairs</string>
+    <string name="cd_campus_hero">Kalyan Polytechnic main campus building, green lawns, and college bus in Jamnagar</string>
+    <string name="cd_career_guide_page">Career Blueprint guide page</string>
+    <string name="cd_close_preview">Close image preview</string>
+    <string name="cd_courses_banner">Kalyan Polytechnic courses overview banner</string>
+    <string name="cd_download_pdf">Download PDF</string>
+    <string name="cd_ebrochure_image">Kalyan Polytechnic official e-Brochure covering courses, facilities, fee structure, and contact details</string>
+    <string name="cd_electrical_banner">Diploma in Electrical Engineering admission open banner</string>
+    <string name="cd_enter_fullscreen">Enter full screen</string>
+    <string name="cd_exit_fullscreen">Exit full screen</string>
+    <string name="cd_external_link">Opens external website</string>
+    <string name="cd_foundation_logo">Darshil Education Foundation Jamnagar official emblem</string>
+    <string name="cd_navigate_section">Open section</string>
+    <string name="cd_placement_banner">Kalyan Polytechnic 100 percent placement banner for B.Voc 2022â€“25 batch</string>
+    <string name="cd_verified_badge">Verified accreditation</string>
+    <string name="cd_whatsapp_chat">Chat on WhatsApp</string>
+    <string name="close_drawer">Close navigation menu</string>
+    <string name="close_sheet">Close sheet</string>
+    <string name="college_subtitle">Jamnagar â€¢ Estd. 2014</string>
+    <string name="default_error_message">Invalid input</string>
+    <string name="default_popup_window_title">Pop-Up Window</string>
+    <string name="dropdown_menu">Dropdown menu</string>
+    <string name="ebrochure_subtitle">Official visual brochure of Kalyan Polytechnic, Jamnagar</string>
+    <string name="ebrochure_title">College e-Brochure</string>
+    <string name="in_progress">In progress</string>
+    <string name="indeterminate">Partially checked</string>
+    <string name="m3c_bottom_sheet_collapse_description">Collapse bottom sheet</string>
+    <string name="m3c_bottom_sheet_dismiss_description">Dismiss bottom sheet</string>
+    <string name="m3c_bottom_sheet_drag_handle_description">Drag handle</string>
+    <string name="m3c_bottom_sheet_expand_description">Expand bottom sheet</string>
+    <string name="m3c_bottom_sheet_pane_title">Bottom Sheet</string>
+    <string name="m3c_date_input_headline">Entered date</string>
+    <string name="m3c_date_input_headline_description">Entered date: %1$s</string>
+    <string name="m3c_date_input_invalid_for_pattern">Date does not match expected pattern: %1$s</string>
+    <string name="m3c_date_input_invalid_not_allowed">Date not allowed: %1$s</string>
+    <string name="m3c_date_input_invalid_year_range">Date out of expected year range %1$s - %2$s</string>
+    <string name="m3c_date_input_label">Date</string>
+    <string name="m3c_date_input_no_input_description">None</string>
+    <string name="m3c_date_input_title">Select date</string>
+    <string name="m3c_date_picker_headline">Selected date</string>
+    <string name="m3c_date_picker_headline_description">Current selection: %1$s</string>
+    <string name="m3c_date_picker_navigate_to_year_description">Navigate to year %1$s</string>
+    <string name="m3c_date_picker_no_selection_description">None</string>
+    <string name="m3c_date_picker_scroll_to_earlier_years">Scroll to show earlier years</string>
+    <string name="m3c_date_picker_scroll_to_later_years">Scroll to show later years</string>
+    <string name="m3c_date_picker_switch_to_calendar_mode">Switch to calendar input mode</string>
+    <string name="m3c_date_picker_switch_to_day_selection">Swipe to select a year, or tap to switch back to selecting a day</string>
+    <string name="m3c_date_picker_switch_to_input_mode">Switch to text input mode</string>
+    <string name="m3c_date_picker_switch_to_next_month">Change to next month</string>
+    <string name="m3c_date_picker_switch_to_previous_month">Change to previous month</string>
+    <string name="m3c_date_picker_switch_to_year_selection">Switch to selecting a year</string>
+    <string name="m3c_date_picker_title">Select date</string>
+    <string name="m3c_date_picker_today_description">Today</string>
+    <string name="m3c_date_picker_year_picker_pane_title">Year picker visible</string>
+    <string name="m3c_date_range_input_invalid_range_input">Invalid date range input</string>
+    <string name="m3c_date_range_input_title">Enter dates</string>
+    <string name="m3c_date_range_picker_day_in_range">In range</string>
+    <string name="m3c_date_range_picker_end_headline">End date</string>
+    <string name="m3c_date_range_picker_scroll_to_next_month">Scroll to show the next month</string>
+    <string name="m3c_date_range_picker_scroll_to_previous_month">Scroll to show the previous month</string>
+    <string name="m3c_date_range_picker_start_headline">Start date</string>
+    <string name="m3c_date_range_picker_title">Select dates</string>
+    <string name="m3c_dialog">Dialog</string>
+    <string name="m3c_dropdown_menu_collapsed">Collapsed</string>
+    <string name="m3c_dropdown_menu_expanded">Expanded</string>
+    <string name="m3c_dropdown_menu_toggle">Toggle dropdown menu</string>
+    <string name="m3c_search_bar_search">Search</string>
+    <string name="m3c_snackbar_dismiss">Dismiss</string>
+    <string name="m3c_suggestions_available">Suggestions below</string>
+    <string name="m3c_time_picker_am">AM</string>
+    <string name="m3c_time_picker_hour">Hour</string>
+    <string name="m3c_time_picker_hour_24h_suffix">%1$d hours</string>
+    <string name="m3c_time_picker_hour_selection">Select hour</string>
+    <string name="m3c_time_picker_hour_suffix">%1$d o\'clock</string>
+    <string name="m3c_time_picker_hour_text_field">for hour</string>
+    <string name="m3c_time_picker_minute">Minute</string>
+    <string name="m3c_time_picker_minute_selection">Select minutes</string>
+    <string name="m3c_time_picker_minute_suffix">%1$d minutes</string>
+    <string name="m3c_time_picker_minute_text_field">for minutes</string>
+    <string name="m3c_time_picker_period_toggle_description">Select AM or PM</string>
+    <string name="m3c_time_picker_pm">PM</string>
+    <string name="m3c_tooltip_long_press_label">Show tooltip</string>
+    <string name="m3c_tooltip_pane_description">Tooltip</string>
+    <string name="nav_brochure">Brochure</string>
+    <string name="nav_campus">Campus</string>
+    <string name="nav_contact">Contact</string>
+    <string name="nav_courses">Courses</string>
+    <string name="nav_guide">Guide</string>
+    <string name="nav_home">Home</string>
+    <string name="navigation_menu">Navigation menu</string>
+    <string name="not_selected">Not selected</string>
+    <string name="range_end">Range end</string>
+    <string name="range_start">Range start</string>
+    <string name="resources_section_title">Guidance &amp; Brochure</string>
+    <string name="section_campus_gallery">Campus &amp; Highlights</string>
+    <string name="section_program_banners">Program Highlights</string>
+    <string name="selected">Selected</string>
+    <string name="state_empty">Empty</string>
+    <string name="state_off">Off</string>
+    <string name="state_on">On</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="switch_role">Switch</string>
+    <string name="tab">Tab</string>
+    <string name="template_percent">%1$d percent.</string>
+    <string name="tooltip_description">tooltip</string>
+    <string name="tooltip_label">show tooltip</string>
+</resources>
+
+
+===== C:\Users\WELCOME\Downloads\Kalyan Polytechnic (1).apk_Decompiler.com\resources\res\values\styles.xml =====
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="DialogWindowTheme" parent="">
+        <item name="android:windowClipToOutline">false</item>
+    </style>
+    <style name="EdgeToEdgeFloatingDialogTheme" parent="@android:style/Theme.DeviceDefault.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowElevation">0dp</item>
+        <item name="android:windowClipToOutline">false</item>
+    </style>
+    <style name="EdgeToEdgeFloatingDialogWindowTheme" parent="">
+        <item name="android:dialogTheme">@style/EdgeToEdgeFloatingDialogTheme</item>
+    </style>
+    <style name="FloatingDialogTheme" parent="">
+        <item name="android:windowIsFloating">false</item>
+    </style>
+    <style name="FloatingDialogWindowTheme" parent="">
+        <item name="android:dialogTheme">@style/FloatingDialogTheme</item>
+        <item name="android:windowClipToOutline">false</item>
+    </style>
+    <style name="TextAppearance.Compat.Notification" parent="@android:style/TextAppearance.Material.Notification">
+    </style>
+    <style name="TextAppearance.Compat.Notification.Info" parent="@android:style/TextAppearance.Material.Notification.Info">
+    </style>
+    <style name="TextAppearance.Compat.Notification.Line2" parent="@style/TextAppearance.Compat.Notification.Info">
+    </style>
+    <style name="TextAppearance.Compat.Notification.Time" parent="@android:style/TextAppearance.Material.Notification.Time">
+    </style>
+    <style name="TextAppearance.Compat.Notification.Title" parent="@android:style/TextAppearance.Material.Notification.Title">
+    </style>
+    <style name="Theme.MyApplication" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+    </style>
+    <style name="Widget.Compat.NotificationActionContainer" parent="">
+        <item name="android:background">@drawable/notification_action_background</item>
+    </style>
+    <style name="Widget.Compat.NotificationActionText" parent="">
+        <item name="android:textAppearance">?android:attr/textAppearanceButton</item>
+        <item name="android:textSize">@dimen/notification_action_text_size</item>
+        <item name="android:textColor">@color/androidx_core_secondary_text_default_material_light</item>
+    </style>
+</resources>
+

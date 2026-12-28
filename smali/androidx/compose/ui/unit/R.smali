@@ -1,0 +1,13 @@
+###### Class androidx.compose.ui.unit.R (androidx.compose.ui.unit.R)
+.class public final Landroidx/compose/ui/unit/R;
+.super Ljava/lang/Object;
+
+
+# direct methods
+.method private constructor <init>()V
+    .registers 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

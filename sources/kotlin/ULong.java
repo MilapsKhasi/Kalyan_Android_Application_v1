@@ -1,0 +1,356 @@
+package kotlin;
+
+import kotlin.jvm.JvmInline;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlin.ranges.ULongRange;
+import kotlin.ranges.URangesKt;
+
+/* JADX INFO: compiled from: ULong.kt */
+/* JADX INFO: loaded from: classes6.dex */
+@Metadata(d1 = {"\u0000\u0096\u0001\n\u0002\u0018\u0002\n\u0002\u0010\u000f\n\u0000\n\u0002\u0010\t\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b2\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u000e\n\u0002\u0010\u0005\n\u0002\b\u0003\n\u0002\u0010\n\n\u0002\b\u0010\n\u0002\u0010\u0007\n\u0002\b\u0003\n\u0002\u0010\u0006\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0002\u0010\u0000\n\u0002\b\u0004\n\u0002\u0018\u0002\b\u0087@\u0018\u0000 \u0084\u00012\b\u0012\u0004\u0012\u00020\u00000\u0001:\u0002\u0084\u0001B\u0019\bA\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u001a\u0002\b\u0006\u001a\u0002\b\u0007¢\u0006\u0004\b\u0004\u0010\u0005J!\u0010\n\u001a\u00020\u000b2\u0006\u0010\f\u001a\u00020\rH\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b\u000e\u0010\u000fJ!\u0010\n\u001a\u00020\u000b2\u0006\u0010\f\u001a\u00020\u0011H\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b\u0012\u0010\u0013J!\u0010\n\u001a\u00020\u000b2\u0006\u0010\f\u001a\u00020\u0014H\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b\u0015\u0010\u0016J!\u0010\n\u001a\u00020\u000b2\u0006\u0010\f\u001a\u00020\u0000H\u0097\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b\u0017\u0010\u0018J!\u0010\u0019\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\rH\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b\u001a\u0010\u001bJ!\u0010\u0019\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\u0011H\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b\u001c\u0010\u001dJ!\u0010\u0019\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\u0014H\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b\u001e\u0010\u001fJ!\u0010\u0019\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\u0000H\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b \u0010!J!\u0010\"\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\rH\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b#\u0010\u001bJ!\u0010\"\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\u0011H\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b$\u0010\u001dJ!\u0010\"\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\u0014H\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b%\u0010\u001fJ!\u0010\"\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\u0000H\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b&\u0010!J!\u0010'\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\rH\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b(\u0010\u001bJ!\u0010'\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\u0011H\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b)\u0010\u001dJ!\u0010'\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\u0014H\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b*\u0010\u001fJ!\u0010'\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\u0000H\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b+\u0010!J!\u0010,\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\rH\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b-\u0010\u001bJ!\u0010,\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\u0011H\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b.\u0010\u001dJ!\u0010,\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\u0014H\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b/\u0010\u001fJ!\u0010,\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\u0000H\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b0\u0010!J!\u00101\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\rH\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b2\u0010\u001bJ!\u00101\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\u0011H\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b3\u0010\u001dJ!\u00101\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\u0014H\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b4\u0010\u001fJ!\u00101\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\u0000H\u0087\u008a\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b5\u0010!J!\u00106\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\rH\u0087\u0088\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b7\u0010\u001bJ!\u00106\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\u0011H\u0087\u0088\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b8\u0010\u001dJ!\u00106\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\u0014H\u0087\u0088\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b9\u0010\u001fJ!\u00106\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\u0000H\u0087\u0088\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b:\u0010!J!\u0010;\u001a\u00020\r2\u0006\u0010\f\u001a\u00020\rH\u0087\u0088\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b<\u0010=J!\u0010;\u001a\u00020\u00112\u0006\u0010\f\u001a\u00020\u0011H\u0087\u0088\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b>\u0010?J!\u0010;\u001a\u00020\u00142\u0006\u0010\f\u001a\u00020\u0014H\u0087\u0088\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b@\u0010\u0016J!\u0010;\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\u0000H\u0087\u0088\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\bA\u0010!J\u0015\u0010B\u001a\u00020\u0000H\u0087\u008a\u0004b\u0002\b\u0010¢\u0006\u0004\bC\u0010\u0005J\u0015\u0010D\u001a\u00020\u0000H\u0087\u008a\u0004b\u0002\b\u0010¢\u0006\u0004\bE\u0010\u0005J\u001d\u0010F\u001a\u00020G2\u0006\u0010\f\u001a\u00020\u0000H\u0087\u008a\u0004b\u0002\b\u0010¢\u0006\u0004\bH\u0010IJ=\u0010J\u001a\u00020G2\u0006\u0010\f\u001a\u00020\u0000H\u0087\u008a\u0004b\f\bL\u0012\b\bM\u0012\u0004\b\b(Nb\u0010\bO\u0012\f\bP\u0012\b\b\fJ\u0004\b\t0Qb\u0002\b\u0010¢\u0006\u0004\bK\u0010IJ!\u0010R\u001a\u00020\u00002\u0006\u0010S\u001a\u00020\u000bH\u0087\u008c\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\bT\u0010\u001fJ!\u0010U\u001a\u00020\u00002\u0006\u0010S\u001a\u00020\u000bH\u0087\u008c\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\bV\u0010\u001fJ!\u0010W\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\u0000H\u0087\u008c\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\bX\u0010!J!\u0010Y\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\u0000H\u0087\u008c\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\bZ\u0010!J!\u0010[\u001a\u00020\u00002\u0006\u0010\f\u001a\u00020\u0000H\u0087\u008c\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b\\\u0010!J\u0019\u0010]\u001a\u00020\u0000H\u0087\u0088\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\b^\u0010\u0005J\u0019\u0010_\u001a\u00020`H\u0087\u0088\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\ba\u0010bJ\u0019\u0010c\u001a\u00020dH\u0087\u0088\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\be\u0010fJ\u0019\u0010g\u001a\u00020\u000bH\u0087\u0088\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\bh\u0010iJ\u0019\u0010j\u001a\u00020\u0003H\u0087\u0088\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\bk\u0010\u0005J\u0019\u0010l\u001a\u00020\rH\u0087\u0088\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\bm\u0010bJ\u0019\u0010n\u001a\u00020\u0011H\u0087\u0088\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\bo\u0010fJ\u0019\u0010p\u001a\u00020\u0014H\u0087\u0088\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\bq\u0010iJ\u0019\u0010r\u001a\u00020\u0000H\u0087\u0088\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\bs\u0010\u0005J\u0019\u0010t\u001a\u00020uH\u0087\u0088\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\bv\u0010wJ\u0019\u0010x\u001a\u00020yH\u0087\u0088\u0004b\u0002\b\u0010b\u0002\b\u0006¢\u0006\u0004\bz\u0010{J\u0015\u0010|\u001a\u00020}H\u0097\u0080\u0004b\u0002\b\u0006¢\u0006\u0004\b~\u0010\u007fJ\u0017\u0010\u0080\u0001\u001a\u00030\u0081\u00012\t\u0010\f\u001a\u0005\u0018\u00010\u0082\u0001HÖ\u0083\u0004J\u000b\u0010\u0083\u0001\u001a\u00020\u000bHÖ\u0081\u0004R\u001b\u0010\u0002\u001a\u00020\u00038\u0000X\u0081\u0084\br\u0002\b\u0007¢\u0006\b\n\u0000\u0012\u0004\b\b\u0010\t\u0088\u0001\u0002\u0092\u0001\u00020\u0003Ê\u0001\r\bL\u0012\t\bM\u0012\u0005\b\b(\u0086\u0001Ê\u0001\u0003\b\u0087\u0001¨\u0006\u0085\u0001"}, d2 = {"Lkotlin/ULong;", "", "data", "", "constructor-impl", "(J)J", "Lkotlin/internal/IntrinsicConstEvaluation;", "Lkotlin/PublishedApi;", "getData$annotations", "()V", "compareTo", "", "other", "Lkotlin/UByte;", "compareTo-7apg3OU", "(JB)I", "Lkotlin/internal/InlineOnly;", "Lkotlin/UShort;", "compareTo-xj2QHRw", "(JS)I", "Lkotlin/UInt;", "compareTo-WZ4Q5Ns", "(JI)I", "compareTo-VKZWuLQ", "(JJ)I", "plus", "plus-7apg3OU", "(JB)J", "plus-xj2QHRw", "(JS)J", "plus-WZ4Q5Ns", "(JI)J", "plus-VKZWuLQ", "(JJ)J", "minus", "minus-7apg3OU", "minus-xj2QHRw", "minus-WZ4Q5Ns", "minus-VKZWuLQ", "times", "times-7apg3OU", "times-xj2QHRw", "times-WZ4Q5Ns", "times-VKZWuLQ", "div", "div-7apg3OU", "div-xj2QHRw", "div-WZ4Q5Ns", "div-VKZWuLQ", "rem", "rem-7apg3OU", "rem-xj2QHRw", "rem-WZ4Q5Ns", "rem-VKZWuLQ", "floorDiv", "floorDiv-7apg3OU", "floorDiv-xj2QHRw", "floorDiv-WZ4Q5Ns", "floorDiv-VKZWuLQ", "mod", "mod-7apg3OU", "(JB)B", "mod-xj2QHRw", "(JS)S", "mod-WZ4Q5Ns", "mod-VKZWuLQ", "inc", "inc-s-VKNKU", "dec", "dec-s-VKNKU", "rangeTo", "Lkotlin/ranges/ULongRange;", "rangeTo-VKZWuLQ", "(JJ)Lkotlin/ranges/ULongRange;", "rangeUntil", "rangeUntil-VKZWuLQ", "Lkotlin/SinceKotlin;", "version", "1.9", "Lkotlin/WasExperimental;", "markerClass", "Lkotlin/ExperimentalStdlibApi;", "shl", "bitCount", "shl-s-VKNKU", "shr", "shr-s-VKNKU", "and", "and-VKZWuLQ", "or", "or-VKZWuLQ", "xor", "xor-VKZWuLQ", "inv", "inv-s-VKNKU", "toByte", "", "toByte-impl", "(J)B", "toShort", "", "toShort-impl", "(J)S", "toInt", "toInt-impl", "(J)I", "toLong", "toLong-impl", "toUByte", "toUByte-w2LRezQ", "toUShort", "toUShort-Mh2AYeg", "toUInt", "toUInt-pVg5ArA", "toULong", "toULong-s-VKNKU", "toFloat", "", "toFloat-impl", "(J)F", "toDouble", "", "toDouble-impl", "(J)D", "toString", "", "toString-impl", "(J)Ljava/lang/String;", "equals", "", "", "hashCode", "Companion", "kotlin-stdlib", "1.5", "Lkotlin/jvm/JvmInline;"}, k = 1, mv = {2, 4, 0}, xi = 48)
+@JvmInline
+public final class ULong implements Comparable<ULong> {
+
+    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
+    public static final Companion INSTANCE = new Companion(null);
+    public static final long MAX_VALUE = -1;
+    public static final long MIN_VALUE = 0;
+    public static final int SIZE_BITS = 64;
+    public static final int SIZE_BYTES = 8;
+    private final long data;
+
+    /* JADX INFO: renamed from: box-impl, reason: not valid java name */
+    public static final /* synthetic */ ULong m7147boximpl(long j) {
+        return new ULong(j);
+    }
+
+    /* JADX INFO: renamed from: constructor-impl, reason: not valid java name */
+    public static long m7153constructorimpl(long j) {
+        return j;
+    }
+
+    /* JADX INFO: renamed from: equals-impl, reason: not valid java name */
+    public static boolean m7159equalsimpl(long j, Object obj) {
+        return (obj instanceof ULong) && j == ((ULong) obj).getData();
+    }
+
+    /* JADX INFO: renamed from: equals-impl0, reason: not valid java name */
+    public static final boolean m7160equalsimpl0(long j, long j2) {
+        return j == j2;
+    }
+
+    public static /* synthetic */ void getData$annotations() {
+    }
+
+    /* JADX INFO: renamed from: hashCode-impl, reason: not valid java name */
+    public static int m7165hashCodeimpl(long j) {
+        return Long.hashCode(j);
+    }
+
+    public boolean equals(Object other) {
+        return m7159equalsimpl(this.data, other);
+    }
+
+    public int hashCode() {
+        return m7165hashCodeimpl(this.data);
+    }
+
+    /* JADX INFO: renamed from: unbox-impl, reason: not valid java name and from getter */
+    public final /* synthetic */ long getData() {
+        return this.data;
+    }
+
+    @Override // java.lang.Comparable
+    public /* bridge */ /* synthetic */ int compareTo(ULong uLong) {
+        return UnsignedKt.ulongCompare(getData(), uLong.getData());
+    }
+
+    private /* synthetic */ ULong(long data) {
+        this.data = data;
+    }
+
+    /* JADX INFO: compiled from: ULong.kt */
+    @Metadata(d1 = {"\u0000\u001c\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\b\n\u0002\b\u0002\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\bB¢\u0006\u0004\b\u0002\u0010\u0003R\u0011\u0010\u0004\u001a\u00020\u0005X\u0086Ô\b¢\u0006\u0004\n\u0002\u0010\u0006R\u0011\u0010\u0007\u001a\u00020\u0005X\u0086Ô\b¢\u0006\u0004\n\u0002\u0010\u0006R\u000f\u0010\b\u001a\u00020\tX\u0086Ô\b¢\u0006\u0002\n\u0000R\u000f\u0010\n\u001a\u00020\tX\u0086Ô\b¢\u0006\u0002\n\u0000¨\u0006\u000b"}, d2 = {"Lkotlin/ULong$Companion;", "", "<init>", "()V", "MIN_VALUE", "Lkotlin/ULong;", "J", "MAX_VALUE", "SIZE_BYTES", "", "SIZE_BITS", "kotlin-stdlib"}, k = 1, mv = {2, 4, 0}, xi = 48)
+    public static final class Companion {
+        public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
+            this();
+        }
+
+        private Companion() {
+        }
+    }
+
+    /* JADX INFO: renamed from: compareTo-7apg3OU, reason: not valid java name */
+    private static final int m7148compareTo7apg3OU(long arg0, byte other) {
+        return Long.compare(arg0 ^ Long.MIN_VALUE, m7153constructorimpl(((long) other) & 255) ^ Long.MIN_VALUE);
+    }
+
+    /* JADX INFO: renamed from: compareTo-xj2QHRw, reason: not valid java name */
+    private static final int m7152compareToxj2QHRw(long arg0, short other) {
+        return Long.compare(arg0 ^ Long.MIN_VALUE, m7153constructorimpl(((long) other) & 65535) ^ Long.MIN_VALUE);
+    }
+
+    /* JADX INFO: renamed from: compareTo-WZ4Q5Ns, reason: not valid java name */
+    private static final int m7151compareToWZ4Q5Ns(long arg0, int other) {
+        return Long.compare(arg0 ^ Long.MIN_VALUE, m7153constructorimpl(((long) other) & 4294967295L) ^ Long.MIN_VALUE);
+    }
+
+    /* JADX INFO: renamed from: compareTo-VKZWuLQ, reason: not valid java name */
+    private int m7149compareToVKZWuLQ(long other) {
+        return UnsignedKt.ulongCompare(getData(), other);
+    }
+
+    /* JADX INFO: renamed from: compareTo-VKZWuLQ, reason: not valid java name */
+    private static int m7150compareToVKZWuLQ(long arg0, long other) {
+        return UnsignedKt.ulongCompare(arg0, other);
+    }
+
+    /* JADX INFO: renamed from: plus-7apg3OU, reason: not valid java name */
+    private static final long m7177plus7apg3OU(long arg0, byte other) {
+        return m7153constructorimpl(m7153constructorimpl(((long) other) & 255) + arg0);
+    }
+
+    /* JADX INFO: renamed from: plus-xj2QHRw, reason: not valid java name */
+    private static final long m7180plusxj2QHRw(long arg0, short other) {
+        return m7153constructorimpl(m7153constructorimpl(((long) other) & 65535) + arg0);
+    }
+
+    /* JADX INFO: renamed from: plus-WZ4Q5Ns, reason: not valid java name */
+    private static final long m7179plusWZ4Q5Ns(long arg0, int other) {
+        return m7153constructorimpl(m7153constructorimpl(((long) other) & 4294967295L) + arg0);
+    }
+
+    /* JADX INFO: renamed from: plus-VKZWuLQ, reason: not valid java name */
+    private static final long m7178plusVKZWuLQ(long arg0, long other) {
+        return m7153constructorimpl(arg0 + other);
+    }
+
+    /* JADX INFO: renamed from: minus-7apg3OU, reason: not valid java name */
+    private static final long m7168minus7apg3OU(long arg0, byte other) {
+        return m7153constructorimpl(arg0 - m7153constructorimpl(((long) other) & 255));
+    }
+
+    /* JADX INFO: renamed from: minus-xj2QHRw, reason: not valid java name */
+    private static final long m7171minusxj2QHRw(long arg0, short other) {
+        return m7153constructorimpl(arg0 - m7153constructorimpl(((long) other) & 65535));
+    }
+
+    /* JADX INFO: renamed from: minus-WZ4Q5Ns, reason: not valid java name */
+    private static final long m7170minusWZ4Q5Ns(long arg0, int other) {
+        return m7153constructorimpl(arg0 - m7153constructorimpl(((long) other) & 4294967295L));
+    }
+
+    /* JADX INFO: renamed from: minus-VKZWuLQ, reason: not valid java name */
+    private static final long m7169minusVKZWuLQ(long arg0, long other) {
+        return m7153constructorimpl(arg0 - other);
+    }
+
+    /* JADX INFO: renamed from: times-7apg3OU, reason: not valid java name */
+    private static final long m7189times7apg3OU(long arg0, byte other) {
+        return m7153constructorimpl(m7153constructorimpl(((long) other) & 255) * arg0);
+    }
+
+    /* JADX INFO: renamed from: times-xj2QHRw, reason: not valid java name */
+    private static final long m7192timesxj2QHRw(long arg0, short other) {
+        return m7153constructorimpl(m7153constructorimpl(((long) other) & 65535) * arg0);
+    }
+
+    /* JADX INFO: renamed from: times-WZ4Q5Ns, reason: not valid java name */
+    private static final long m7191timesWZ4Q5Ns(long arg0, int other) {
+        return m7153constructorimpl(m7153constructorimpl(((long) other) & 4294967295L) * arg0);
+    }
+
+    /* JADX INFO: renamed from: times-VKZWuLQ, reason: not valid java name */
+    private static final long m7190timesVKZWuLQ(long arg0, long other) {
+        return m7153constructorimpl(arg0 * other);
+    }
+
+    /* JADX INFO: renamed from: div-7apg3OU, reason: not valid java name */
+    private static final long m7155div7apg3OU(long arg0, byte other) {
+        return NumbersKt__BigIntegersKt$$ExternalSyntheticBackport0.m(arg0, m7153constructorimpl(((long) other) & 255));
+    }
+
+    /* JADX INFO: renamed from: div-xj2QHRw, reason: not valid java name */
+    private static final long m7158divxj2QHRw(long arg0, short other) {
+        return NumbersKt__BigIntegersKt$$ExternalSyntheticBackport0.m(arg0, m7153constructorimpl(((long) other) & 65535));
+    }
+
+    /* JADX INFO: renamed from: div-WZ4Q5Ns, reason: not valid java name */
+    private static final long m7157divWZ4Q5Ns(long arg0, int other) {
+        return NumbersKt__BigIntegersKt$$ExternalSyntheticBackport0.m(arg0, m7153constructorimpl(((long) other) & 4294967295L));
+    }
+
+    /* JADX INFO: renamed from: div-VKZWuLQ, reason: not valid java name */
+    private static final long m7156divVKZWuLQ(long arg0, long other) {
+        return UnsignedKt.m7332ulongDivideeb3DHEI(arg0, other);
+    }
+
+    /* JADX INFO: renamed from: rem-7apg3OU, reason: not valid java name */
+    private static final long m7183rem7apg3OU(long arg0, byte other) {
+        return NumbersKt__BigIntegersKt$$ExternalSyntheticBackport1.m(arg0, m7153constructorimpl(((long) other) & 255));
+    }
+
+    /* JADX INFO: renamed from: rem-xj2QHRw, reason: not valid java name */
+    private static final long m7186remxj2QHRw(long arg0, short other) {
+        return NumbersKt__BigIntegersKt$$ExternalSyntheticBackport1.m(arg0, m7153constructorimpl(((long) other) & 65535));
+    }
+
+    /* JADX INFO: renamed from: rem-WZ4Q5Ns, reason: not valid java name */
+    private static final long m7185remWZ4Q5Ns(long arg0, int other) {
+        return NumbersKt__BigIntegersKt$$ExternalSyntheticBackport1.m(arg0, m7153constructorimpl(((long) other) & 4294967295L));
+    }
+
+    /* JADX INFO: renamed from: rem-VKZWuLQ, reason: not valid java name */
+    private static final long m7184remVKZWuLQ(long arg0, long other) {
+        return UnsignedKt.m7333ulongRemaindereb3DHEI(arg0, other);
+    }
+
+    /* JADX INFO: renamed from: floorDiv-7apg3OU, reason: not valid java name */
+    private static final long m7161floorDiv7apg3OU(long arg0, byte other) {
+        return NumbersKt__BigIntegersKt$$ExternalSyntheticBackport0.m(arg0, m7153constructorimpl(((long) other) & 255));
+    }
+
+    /* JADX INFO: renamed from: floorDiv-xj2QHRw, reason: not valid java name */
+    private static final long m7164floorDivxj2QHRw(long arg0, short other) {
+        return NumbersKt__BigIntegersKt$$ExternalSyntheticBackport0.m(arg0, m7153constructorimpl(((long) other) & 65535));
+    }
+
+    /* JADX INFO: renamed from: floorDiv-WZ4Q5Ns, reason: not valid java name */
+    private static final long m7163floorDivWZ4Q5Ns(long arg0, int other) {
+        return NumbersKt__BigIntegersKt$$ExternalSyntheticBackport0.m(arg0, m7153constructorimpl(((long) other) & 4294967295L));
+    }
+
+    /* JADX INFO: renamed from: floorDiv-VKZWuLQ, reason: not valid java name */
+    private static final long m7162floorDivVKZWuLQ(long arg0, long other) {
+        return NumbersKt__BigIntegersKt$$ExternalSyntheticBackport0.m(arg0, other);
+    }
+
+    /* JADX INFO: renamed from: mod-7apg3OU, reason: not valid java name */
+    private static final byte m7172mod7apg3OU(long arg0, byte other) {
+        return UByte.m6997constructorimpl((byte) NumbersKt__BigIntegersKt$$ExternalSyntheticBackport1.m(arg0, m7153constructorimpl(((long) other) & 255)));
+    }
+
+    /* JADX INFO: renamed from: mod-xj2QHRw, reason: not valid java name */
+    private static final short m7175modxj2QHRw(long arg0, short other) {
+        return UShort.m7260constructorimpl((short) NumbersKt__BigIntegersKt$$ExternalSyntheticBackport1.m(arg0, m7153constructorimpl(((long) other) & 65535)));
+    }
+
+    /* JADX INFO: renamed from: mod-WZ4Q5Ns, reason: not valid java name */
+    private static final int m7174modWZ4Q5Ns(long arg0, int other) {
+        return UInt.m7074constructorimpl((int) NumbersKt__BigIntegersKt$$ExternalSyntheticBackport1.m(arg0, m7153constructorimpl(((long) other) & 4294967295L)));
+    }
+
+    /* JADX INFO: renamed from: mod-VKZWuLQ, reason: not valid java name */
+    private static final long m7173modVKZWuLQ(long arg0, long other) {
+        return NumbersKt__BigIntegersKt$$ExternalSyntheticBackport1.m(arg0, other);
+    }
+
+    /* JADX INFO: renamed from: inc-s-VKNKU, reason: not valid java name */
+    private static final long m7166incsVKNKU(long arg0) {
+        return m7153constructorimpl(1 + arg0);
+    }
+
+    /* JADX INFO: renamed from: dec-s-VKNKU, reason: not valid java name */
+    private static final long m7154decsVKNKU(long arg0) {
+        return m7153constructorimpl((-1) + arg0);
+    }
+
+    /* JADX INFO: renamed from: rangeTo-VKZWuLQ, reason: not valid java name */
+    private static final ULongRange m7181rangeToVKZWuLQ(long arg0, long other) {
+        return new ULongRange(arg0, other, null);
+    }
+
+    /* JADX INFO: renamed from: rangeUntil-VKZWuLQ, reason: not valid java name */
+    private static final ULongRange m7182rangeUntilVKZWuLQ(long arg0, long other) {
+        return URangesKt.m8301untileb3DHEI(arg0, other);
+    }
+
+    /* JADX INFO: renamed from: shl-s-VKNKU, reason: not valid java name */
+    private static final long m7187shlsVKNKU(long arg0, int bitCount) {
+        return m7153constructorimpl(arg0 << bitCount);
+    }
+
+    /* JADX INFO: renamed from: shr-s-VKNKU, reason: not valid java name */
+    private static final long m7188shrsVKNKU(long arg0, int bitCount) {
+        return m7153constructorimpl(arg0 >>> bitCount);
+    }
+
+    /* JADX INFO: renamed from: and-VKZWuLQ, reason: not valid java name */
+    private static final long m7146andVKZWuLQ(long arg0, long other) {
+        return m7153constructorimpl(arg0 & other);
+    }
+
+    /* JADX INFO: renamed from: or-VKZWuLQ, reason: not valid java name */
+    private static final long m7176orVKZWuLQ(long arg0, long other) {
+        return m7153constructorimpl(arg0 | other);
+    }
+
+    /* JADX INFO: renamed from: xor-VKZWuLQ, reason: not valid java name */
+    private static final long m7204xorVKZWuLQ(long arg0, long other) {
+        return m7153constructorimpl(arg0 ^ other);
+    }
+
+    /* JADX INFO: renamed from: inv-s-VKNKU, reason: not valid java name */
+    private static final long m7167invsVKNKU(long arg0) {
+        return m7153constructorimpl(~arg0);
+    }
+
+    /* JADX INFO: renamed from: toByte-impl, reason: not valid java name */
+    private static final byte m7193toByteimpl(long arg0) {
+        return (byte) arg0;
+    }
+
+    /* JADX INFO: renamed from: toShort-impl, reason: not valid java name */
+    private static final short m7198toShortimpl(long arg0) {
+        return (short) arg0;
+    }
+
+    /* JADX INFO: renamed from: toInt-impl, reason: not valid java name */
+    private static final int m7196toIntimpl(long arg0) {
+        return (int) arg0;
+    }
+
+    /* JADX INFO: renamed from: toLong-impl, reason: not valid java name */
+    private static final long m7197toLongimpl(long arg0) {
+        return arg0;
+    }
+
+    /* JADX INFO: renamed from: toUByte-w2LRezQ, reason: not valid java name */
+    private static final byte m7200toUBytew2LRezQ(long arg0) {
+        return UByte.m6997constructorimpl((byte) arg0);
+    }
+
+    /* JADX INFO: renamed from: toUShort-Mh2AYeg, reason: not valid java name */
+    private static final short m7203toUShortMh2AYeg(long arg0) {
+        return UShort.m7260constructorimpl((short) arg0);
+    }
+
+    /* JADX INFO: renamed from: toUInt-pVg5ArA, reason: not valid java name */
+    private static final int m7201toUIntpVg5ArA(long arg0) {
+        return UInt.m7074constructorimpl((int) arg0);
+    }
+
+    /* JADX INFO: renamed from: toULong-s-VKNKU, reason: not valid java name */
+    private static final long m7202toULongsVKNKU(long arg0) {
+        return arg0;
+    }
+
+    /* JADX INFO: renamed from: toFloat-impl, reason: not valid java name */
+    private static final float m7195toFloatimpl(long arg0) {
+        return (float) UnsignedKt.ulongToDouble(arg0);
+    }
+
+    /* JADX INFO: renamed from: toDouble-impl, reason: not valid java name */
+    private static final double m7194toDoubleimpl(long arg0) {
+        return UnsignedKt.ulongToDouble(arg0);
+    }
+
+    /* JADX INFO: renamed from: toString-impl, reason: not valid java name */
+    public static String m7199toStringimpl(long arg0) {
+        return UnsignedKt.ulongToString(arg0, 10);
+    }
+
+    public String toString() {
+        return m7199toStringimpl(this.data);
+    }
+}

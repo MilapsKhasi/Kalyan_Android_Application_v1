@@ -1,0 +1,711 @@
+###### Class androidx.compose.ui.input.nestedscroll.NestedScrollDispatcher (androidx.compose.ui.input.nestedscroll.NestedScrollDispatcher)
+.class public final Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;
+.super Ljava/lang/Object;
+.source "NestedScrollModifier.kt"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000>\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0008\n\u0002\u0018\u0002\n\u0002\u0008\u0005\n\u0002\u0018\u0002\n\u0002\u0008\u0007\n\u0002\u0018\u0002\n\u0002\u0008\u0005\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\t\u0008\u0007\u0018\u00002\u00020\u0001B\u0005\u00a2\u0006\u0002\u0010\u0002J#\u0010\u001b\u001a\u00020\u001c2\u0006\u0010\u001d\u001a\u00020\u001c2\u0006\u0010\u001e\u001a\u00020\u001cH\u0086@\u00f8\u0001\u0000\u00a2\u0006\u0004\u0008\u001f\u0010 J(\u0010!\u001a\u00020\"2\u0006\u0010\u001d\u001a\u00020\"2\u0006\u0010\u001e\u001a\u00020\"2\u0006\u0010#\u001a\u00020$\u00f8\u0001\u0000\u00a2\u0006\u0004\u0008%\u0010&J\u001b\u0010\'\u001a\u00020\u001c2\u0006\u0010\u001e\u001a\u00020\u001cH\u0086@\u00f8\u0001\u0000\u00a2\u0006\u0004\u0008(\u0010)J \u0010*\u001a\u00020\"2\u0006\u0010\u001e\u001a\u00020\"2\u0006\u0010#\u001a\u00020$\u00f8\u0001\u0000\u00a2\u0006\u0004\u0008+\u0010,R\"\u0010\u0003\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00050\u0004X\u0080\u000e\u00a2\u0006\u000e\n\u0000\u001a\u0004\u0008\u0006\u0010\u0007\"\u0004\u0008\u0008\u0010\tR\u0011\u0010\n\u001a\u00020\u00058F\u00a2\u0006\u0006\u001a\u0004\u0008\u000b\u0010\u000cR\u001c\u0010\r\u001a\u0004\u0018\u00010\u000eX\u0080\u000e\u00a2\u0006\u000e\n\u0000\u001a\u0004\u0008\u000f\u0010\u0010\"\u0004\u0008\u0011\u0010\u0012R\u0016\u0010\u0013\u001a\u0004\u0018\u00010\u00148@X\u0080\u0004\u00a2\u0006\u0006\u001a\u0004\u0008\u0015\u0010\u0016R\u001c\u0010\u0017\u001a\u0004\u0018\u00010\u0005X\u0080\u000e\u00a2\u0006\u000e\n\u0000\u001a\u0004\u0008\u0018\u0010\u000c\"\u0004\u0008\u0019\u0010\u001a\u0082\u0002\u0007\n\u0005\u0008\u00a1\u001e0\u0001\u00a8\u0006-"
+    }
+    d2 = {
+        "Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;",
+        "",
+        "()V",
+        "calculateNestedScrollScope",
+        "Lkotlin/Function0;",
+        "Lkotlinx/coroutines/CoroutineScope;",
+        "getCalculateNestedScrollScope$ui_release",
+        "()Lkotlin/jvm/functions/Function0;",
+        "setCalculateNestedScrollScope$ui_release",
+        "(Lkotlin/jvm/functions/Function0;)V",
+        "coroutineScope",
+        "getCoroutineScope",
+        "()Lkotlinx/coroutines/CoroutineScope;",
+        "nestedScrollNode",
+        "Landroidx/compose/ui/input/nestedscroll/NestedScrollNode;",
+        "getNestedScrollNode$ui_release",
+        "()Landroidx/compose/ui/input/nestedscroll/NestedScrollNode;",
+        "setNestedScrollNode$ui_release",
+        "(Landroidx/compose/ui/input/nestedscroll/NestedScrollNode;)V",
+        "parent",
+        "Landroidx/compose/ui/input/nestedscroll/NestedScrollConnection;",
+        "getParent$ui_release",
+        "()Landroidx/compose/ui/input/nestedscroll/NestedScrollConnection;",
+        "scope",
+        "getScope$ui_release",
+        "setScope$ui_release",
+        "(Lkotlinx/coroutines/CoroutineScope;)V",
+        "dispatchPostFling",
+        "Landroidx/compose/ui/unit/Velocity;",
+        "consumed",
+        "available",
+        "dispatchPostFling-RZ2iAVY",
+        "(JJLkotlin/coroutines/Continuation;)Ljava/lang/Object;",
+        "dispatchPostScroll",
+        "Landroidx/compose/ui/geometry/Offset;",
+        "source",
+        "Landroidx/compose/ui/input/nestedscroll/NestedScrollSource;",
+        "dispatchPostScroll-DzOQY0M",
+        "(JJI)J",
+        "dispatchPreFling",
+        "dispatchPreFling-QWom1Mo",
+        "(JLkotlin/coroutines/Continuation;)Ljava/lang/Object;",
+        "dispatchPreScroll",
+        "dispatchPreScroll-OzD1aCk",
+        "(JI)J",
+        "ui_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field public static final $stable:I
+
+
+# instance fields
+.field private calculateNestedScrollScope:Lkotlin/jvm/functions/Function0;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lkotlin/jvm/functions/Function0<",
+            "+",
+            "Lkotlinx/coroutines/CoroutineScope;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private nestedScrollNode:Landroidx/compose/ui/input/nestedscroll/NestedScrollNode;
+
+.field private scope:Lkotlinx/coroutines/CoroutineScope;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .registers 1
+
+    const/16 v0, 0x8
+
+    sput v0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;->$stable:I
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .registers 2
+
+    .line 114
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 119
+    new-instance v0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$calculateNestedScrollScope$1;
+
+    invoke-direct {v0, p0}, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$calculateNestedScrollScope$1;-><init>(Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;)V
+
+    check-cast v0, Lkotlin/jvm/functions/Function0;
+
+    iput-object v0, p0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;->calculateNestedScrollScope:Lkotlin/jvm/functions/Function0;
+
+    .line 114
+    return-void
+.end method
+
+
+# virtual methods
+.method public final dispatchPostFling-RZ2iAVY(JJLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    .registers 13
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(JJ",
+            "Lkotlin/coroutines/Continuation<",
+            "-",
+            "Landroidx/compose/ui/unit/Velocity;",
+            ">;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+
+    instance-of v0, p5, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$dispatchPostFling$1;
+
+    if-eqz v0, :cond_14
+
+    move-object v0, p5
+
+    check-cast v0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$dispatchPostFling$1;
+
+    iget v1, v0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$dispatchPostFling$1;->label:I
+
+    const/high16 v2, -0x80000000
+
+    and-int/2addr v1, v2
+
+    if-eqz v1, :cond_14
+
+    iget p5, v0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$dispatchPostFling$1;->label:I
+
+    sub-int/2addr p5, v2
+
+    iput p5, v0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$dispatchPostFling$1;->label:I
+
+    goto :goto_19
+
+    :cond_14
+    new-instance v0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$dispatchPostFling$1;
+
+    invoke-direct {v0, p0, p5}, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$dispatchPostFling$1;-><init>(Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;Lkotlin/coroutines/Continuation;)V
+
+    :goto_19
+    move-object v6, v0
+
+    .local v6, "$continuation":Lkotlin/coroutines/Continuation;
+    iget-object p5, v6, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$dispatchPostFling$1;->result:Ljava/lang/Object;
+
+    .local p5, "$result":Ljava/lang/Object;
+    invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
+
+    move-result-object v0
+
+    .line 217
+    iget v1, v6, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$dispatchPostFling$1;->label:I
+
+    packed-switch v1, :pswitch_data_5a
+
+    .end local v6    # "$continuation":Lkotlin/coroutines/Continuation;
+    .end local p5    # "$result":Ljava/lang/Object;
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string p2, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    .restart local v6    # "$continuation":Lkotlin/coroutines/Continuation;
+    .restart local p5    # "$result":Ljava/lang/Object;
+    :pswitch_2d
+    invoke-static {p5}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    move-object p1, p5
+
+    goto :goto_48
+
+    :pswitch_32
+    invoke-static {p5}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    move-object v1, p0
+
+    .local v1, "this":Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;
+    move-wide v2, p1
+
+    .local v2, "consumed":J
+    move-wide v4, p3
+
+    .line 218
+    .local v4, "available":J
+    invoke-virtual {v1}, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;->getParent$ui_release()Landroidx/compose/ui/input/nestedscroll/NestedScrollConnection;
+
+    move-result-object v1
+
+    .end local v1    # "this":Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;
+    if-eqz v1, :cond_4f
+
+    const/4 p1, 0x1
+
+    iput p1, v6, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$dispatchPostFling$1;->label:I
+
+    invoke-interface/range {v1 .. v6}, Landroidx/compose/ui/input/nestedscroll/NestedScrollConnection;->onPostFling-RZ2iAVY(JJLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    .end local v2    # "consumed":J
+    .end local v4    # "available":J
+    if-ne p1, v0, :cond_48
+
+    .line 217
+    return-object v0
+
+    .line 218
+    :cond_48
+    :goto_48
+    check-cast p1, Landroidx/compose/ui/unit/Velocity;
+
+    invoke-virtual {p1}, Landroidx/compose/ui/unit/Velocity;->unbox-impl()J
+
+    move-result-wide p1
+
+    goto :goto_55
+
+    :cond_4f
+    sget-object p1, Landroidx/compose/ui/unit/Velocity;->Companion:Landroidx/compose/ui/unit/Velocity$Companion;
+
+    invoke-virtual {p1}, Landroidx/compose/ui/unit/Velocity$Companion;->getZero-9UxMQ8M()J
+
+    move-result-wide p1
+
+    :goto_55
+    invoke-static {p1, p2}, Landroidx/compose/ui/unit/Velocity;->box-impl(J)Landroidx/compose/ui/unit/Velocity;
+
+    move-result-object p1
+
+    return-object p1
+
+    :pswitch_data_5a
+    .packed-switch 0x0
+        :pswitch_32
+        :pswitch_2d
+    .end packed-switch
+.end method
+
+.method public final dispatchPostScroll-DzOQY0M(JJI)J
+    .registers 12
+    .param p1, "consumed"    # J
+    .param p3, "available"    # J
+    .param p5, "source"    # I
+
+    .line 188
+    invoke-virtual {p0}, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;->getParent$ui_release()Landroidx/compose/ui/input/nestedscroll/NestedScrollConnection;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_e
+
+    move-wide v1, p1
+
+    move-wide v3, p3
+
+    move v5, p5
+
+    .end local p1    # "consumed":J
+    .end local p3    # "available":J
+    .end local p5    # "source":I
+    .local v1, "consumed":J
+    .local v3, "available":J
+    .local v5, "source":I
+    invoke-interface/range {v0 .. v5}, Landroidx/compose/ui/input/nestedscroll/NestedScrollConnection;->onPostScroll-DzOQY0M(JJI)J
+
+    move-result-wide p1
+
+    goto :goto_17
+
+    .end local v1    # "consumed":J
+    .end local v3    # "available":J
+    .end local v5    # "source":I
+    .restart local p1    # "consumed":J
+    .restart local p3    # "available":J
+    .restart local p5    # "source":I
+    :cond_e
+    move-wide v1, p1
+
+    move-wide v3, p3
+
+    move v5, p5
+
+    .end local p1    # "consumed":J
+    .end local p3    # "available":J
+    .end local p5    # "source":I
+    .restart local v1    # "consumed":J
+    .restart local v3    # "available":J
+    .restart local v5    # "source":I
+    sget-object p1, Landroidx/compose/ui/geometry/Offset;->Companion:Landroidx/compose/ui/geometry/Offset$Companion;
+
+    invoke-virtual {p1}, Landroidx/compose/ui/geometry/Offset$Companion;->getZero-F1C5BW0()J
+
+    move-result-wide p1
+
+    :goto_17
+    return-wide p1
+.end method
+
+.method public final dispatchPreFling-QWom1Mo(JLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    .registers 8
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(J",
+            "Lkotlin/coroutines/Continuation<",
+            "-",
+            "Landroidx/compose/ui/unit/Velocity;",
+            ">;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+
+    instance-of v0, p3, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$dispatchPreFling$1;
+
+    if-eqz v0, :cond_14
+
+    move-object v0, p3
+
+    check-cast v0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$dispatchPreFling$1;
+
+    iget v1, v0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$dispatchPreFling$1;->label:I
+
+    const/high16 v2, -0x80000000
+
+    and-int/2addr v1, v2
+
+    if-eqz v1, :cond_14
+
+    iget p3, v0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$dispatchPreFling$1;->label:I
+
+    sub-int/2addr p3, v2
+
+    iput p3, v0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$dispatchPreFling$1;->label:I
+
+    goto :goto_19
+
+    :cond_14
+    new-instance v0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$dispatchPreFling$1;
+
+    invoke-direct {v0, p0, p3}, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$dispatchPreFling$1;-><init>(Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;Lkotlin/coroutines/Continuation;)V
+
+    .local v0, "$continuation":Lkotlin/coroutines/Continuation;
+    :goto_19
+    iget-object p3, v0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$dispatchPreFling$1;->result:Ljava/lang/Object;
+
+    .local p3, "$result":Ljava/lang/Object;
+    invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
+
+    move-result-object v1
+
+    .line 202
+    iget v2, v0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$dispatchPreFling$1;->label:I
+
+    packed-switch v2, :pswitch_data_58
+
+    .end local v0    # "$continuation":Lkotlin/coroutines/Continuation;
+    .end local p3    # "$result":Ljava/lang/Object;
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string p2, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    .restart local v0    # "$continuation":Lkotlin/coroutines/Continuation;
+    .restart local p3    # "$result":Ljava/lang/Object;
+    :pswitch_2c
+    invoke-static {p3}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    move-object p1, p3
+
+    goto :goto_45
+
+    :pswitch_31
+    invoke-static {p3}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    move-object v2, p0
+
+    .line 203
+    .local v2, "this":Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;
+    .local p1, "available":J
+    invoke-virtual {v2}, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;->getParent$ui_release()Landroidx/compose/ui/input/nestedscroll/NestedScrollConnection;
+
+    move-result-object v2
+
+    .end local v2    # "this":Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;
+    if-eqz v2, :cond_4c
+
+    const/4 v3, 0x1
+
+    iput v3, v0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$dispatchPreFling$1;->label:I
+
+    invoke-interface {v2, p1, p2, v0}, Landroidx/compose/ui/input/nestedscroll/NestedScrollConnection;->onPreFling-QWom1Mo(JLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    .end local p1    # "available":J
+    if-ne p1, v1, :cond_45
+
+    .line 202
+    return-object v1
+
+    .line 203
+    :cond_45
+    :goto_45
+    check-cast p1, Landroidx/compose/ui/unit/Velocity;
+
+    invoke-virtual {p1}, Landroidx/compose/ui/unit/Velocity;->unbox-impl()J
+
+    move-result-wide p1
+
+    goto :goto_52
+
+    :cond_4c
+    sget-object p1, Landroidx/compose/ui/unit/Velocity;->Companion:Landroidx/compose/ui/unit/Velocity$Companion;
+
+    invoke-virtual {p1}, Landroidx/compose/ui/unit/Velocity$Companion;->getZero-9UxMQ8M()J
+
+    move-result-wide p1
+
+    :goto_52
+    invoke-static {p1, p2}, Landroidx/compose/ui/unit/Velocity;->box-impl(J)Landroidx/compose/ui/unit/Velocity;
+
+    move-result-object p1
+
+    return-object p1
+
+    nop
+
+    :pswitch_data_58
+    .packed-switch 0x0
+        :pswitch_31
+        :pswitch_2c
+    .end packed-switch
+.end method
+
+.method public final dispatchPreScroll-OzD1aCk(JI)J
+    .registers 6
+    .param p1, "available"    # J
+    .param p3, "source"    # I
+
+    .line 168
+    invoke-virtual {p0}, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;->getParent$ui_release()Landroidx/compose/ui/input/nestedscroll/NestedScrollConnection;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_b
+
+    invoke-interface {v0, p1, p2, p3}, Landroidx/compose/ui/input/nestedscroll/NestedScrollConnection;->onPreScroll-OzD1aCk(JI)J
+
+    move-result-wide v0
+
+    goto :goto_11
+
+    :cond_b
+    sget-object v0, Landroidx/compose/ui/geometry/Offset;->Companion:Landroidx/compose/ui/geometry/Offset$Companion;
+
+    invoke-virtual {v0}, Landroidx/compose/ui/geometry/Offset$Companion;->getZero-F1C5BW0()J
+
+    move-result-wide v0
+
+    :goto_11
+    return-wide v0
+.end method
+
+.method public final getCalculateNestedScrollScope$ui_release()Lkotlin/jvm/functions/Function0;
+    .registers 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lkotlin/jvm/functions/Function0<",
+            "Lkotlinx/coroutines/CoroutineScope;",
+            ">;"
+        }
+    .end annotation
+
+    .line 119
+    iget-object v0, p0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;->calculateNestedScrollScope:Lkotlin/jvm/functions/Function0;
+
+    return-object v0
+.end method
+
+.method public final getCoroutineScope()Lkotlinx/coroutines/CoroutineScope;
+    .registers 3
+
+    .line 145
+    iget-object v0, p0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;->calculateNestedScrollScope:Lkotlin/jvm/functions/Function0;
+
+    invoke-interface {v0}, Lkotlin/jvm/functions/Function0;->invoke()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lkotlinx/coroutines/CoroutineScope;
+
+    if-eqz v0, :cond_b
+
+    .line 148
+    return-object v0
+
+    .line 145
+    :cond_b
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 146
+    nop
+
+    .line 145
+    const-string v1, "in order to access nested coroutine scope you need to attach dispatcher to the `Modifier.nestedScroll` first."
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final getNestedScrollNode$ui_release()Landroidx/compose/ui/input/nestedscroll/NestedScrollNode;
+    .registers 2
+
+    .line 116
+    iget-object v0, p0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;->nestedScrollNode:Landroidx/compose/ui/input/nestedscroll/NestedScrollNode;
+
+    return-object v0
+.end method
+
+.method public final getParent$ui_release()Landroidx/compose/ui/input/nestedscroll/NestedScrollConnection;
+    .registers 2
+
+    .line 155
+    iget-object v0, p0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;->nestedScrollNode:Landroidx/compose/ui/input/nestedscroll/NestedScrollNode;
+
+    if-eqz v0, :cond_9
+
+    invoke-virtual {v0}, Landroidx/compose/ui/input/nestedscroll/NestedScrollNode;->getParentNestedScrollNode$ui_release()Landroidx/compose/ui/input/nestedscroll/NestedScrollNode;
+
+    move-result-object v0
+
+    goto :goto_a
+
+    :cond_9
+    const/4 v0, 0x0
+
+    :goto_a
+    check-cast v0, Landroidx/compose/ui/input/nestedscroll/NestedScrollConnection;
+
+    return-object v0
+.end method
+
+.method public final getScope$ui_release()Lkotlinx/coroutines/CoroutineScope;
+    .registers 2
+
+    .line 122
+    iget-object v0, p0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;->scope:Lkotlinx/coroutines/CoroutineScope;
+
+    return-object v0
+.end method
+
+.method public final setCalculateNestedScrollScope$ui_release(Lkotlin/jvm/functions/Function0;)V
+    .registers 2
+    .param p1, "<set-?>"    # Lkotlin/jvm/functions/Function0;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lkotlin/jvm/functions/Function0<",
+            "+",
+            "Lkotlinx/coroutines/CoroutineScope;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 119
+    iput-object p1, p0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;->calculateNestedScrollScope:Lkotlin/jvm/functions/Function0;
+
+    return-void
+.end method
+
+.method public final setNestedScrollNode$ui_release(Landroidx/compose/ui/input/nestedscroll/NestedScrollNode;)V
+    .registers 2
+    .param p1, "<set-?>"    # Landroidx/compose/ui/input/nestedscroll/NestedScrollNode;
+
+    .line 116
+    iput-object p1, p0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;->nestedScrollNode:Landroidx/compose/ui/input/nestedscroll/NestedScrollNode;
+
+    return-void
+.end method
+
+.method public final setScope$ui_release(Lkotlinx/coroutines/CoroutineScope;)V
+    .registers 2
+    .param p1, "<set-?>"    # Lkotlinx/coroutines/CoroutineScope;
+
+    .line 122
+    iput-object p1, p0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;->scope:Lkotlinx/coroutines/CoroutineScope;
+
+    return-void
+.end method
+
+###### Class androidx.compose.ui.input.nestedscroll.NestedScrollDispatcher$calculateNestedScrollScope$1 (androidx.compose.ui.input.nestedscroll.NestedScrollDispatcher$calculateNestedScrollScope$1)
+.class final Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$calculateNestedScrollScope$1;
+.super Lkotlin/jvm/internal/Lambda;
+.source "NestedScrollModifier.kt"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;-><init>()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function0<",
+        "Lkotlinx/coroutines/CoroutineScope;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0008\n\u0000\n\u0002\u0018\u0002\n\u0000\u0010\u0000\u001a\u0004\u0018\u00010\u0001H\n\u00a2\u0006\u0002\u0008\u0002"
+    }
+    d2 = {
+        "<anonymous>",
+        "Lkotlinx/coroutines/CoroutineScope;",
+        "invoke"
+    }
+    k = 0x3
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;
+
+
+# direct methods
+.method constructor <init>(Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;)V
+    .registers 3
+
+    iput-object p1, p0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$calculateNestedScrollScope$1;->this$0:Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, Lkotlin/jvm/internal/Lambda;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke()Ljava/lang/Object;
+    .registers 2
+
+    .line 119
+    invoke-virtual {p0}, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$calculateNestedScrollScope$1;->invoke()Lkotlinx/coroutines/CoroutineScope;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public final invoke()Lkotlinx/coroutines/CoroutineScope;
+    .registers 2
+
+    .line 119
+    iget-object v0, p0, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher$calculateNestedScrollScope$1;->this$0:Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;
+
+    invoke-virtual {v0}, Landroidx/compose/ui/input/nestedscroll/NestedScrollDispatcher;->getScope$ui_release()Lkotlinx/coroutines/CoroutineScope;
+
+    move-result-object v0
+
+    return-object v0
+.end method
